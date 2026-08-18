@@ -1,0 +1,719 @@
+{
+    "text": " We are going to look into what is data science by using a very simple example today. Let's say you own a restaurant business and you have restaurants in New York and San Diego. As a business owner, your local managers are sending you monthly sales number in the excel file. One approach you might take to measure the health of your business is plot a side-by-side bar chart to measure the monthly sales numbers. And by looking at it, you immediately realize that New York restaurant is not doing good during summer months. This simple visualization help you make a business decision that maybe during the month of summer, I need to run a spatial promotion in New York restaurant. So what happened here is you had data. You use a technology which is excel file and bar charts to come up with the insight that New York restaurant is not performing good in summer months, which help you drive a business decision that you should run a spatial promotion during summer months in New York restaurants. This is called data science. Data science is a process of getting insights from your data using technology. You just realize that you don't need to do machine learning and deep learning in order to be a data scientist. You can do data science in excel file as well. That's what people used to do before. But in last few years, the volume of data has increased too much because of evolution of internet, data coming from smart devices and social media. So now Microsoft excel cannot work on this huge volume of data because data is not data. It is big data. So for big data, you need advanced technology and tools such as Python and R. These are the programming languages that data scientists use to perform the data analysis. For data store and distributed computing, you need Apache Hadoop and Apache Spark. For visualization, you need tabloop, power BI, matplotlib, Jupiter notebook. And for deep learning, you might need a TensorFlow, PyTorch or even a psychic learn. So all these advanced tools help you analyze the big data in a very effective way. And as a data scientist, this will help you draw insights in a little convenient way. So if you are a data scientist working in an organization, your typical data science project will look something like this. It always starts with a business problem. UN business manager will work out the requirements and what kind of problem you are trying to solve first. Based on that, the second step will be data collection. In the case of restaurant example, it was individual restaurant managers sending the monthly sales data in the excel file. It could be something else. If you are trying to solve deep learning problem, then you might have to collect the data from internet or some third party vendor or from in house. Once the data collection step is over, the third step is data cleaning and data exploration. In restaurant example, we draw a bar chart to do data visualization. In other cases, you might have to clean data because data is not always perfect. There might be outliers, there might be errors. So using various tools, as a data scientist, you clean that error and remove the outliers and make data ready for the next step. Data cleaning is a very important step in the data science process and that's where most of the data scientists spend their time on. The next step after data cleaning and visualization is building a model. Now if your problem is simple, you don't have to build the model. You can just do a simple visualization and draw some insights. For complex problems, you have to build a machine learning model. So you might try different machine learning models and then try to measure the performance. Use grid search CV to hyper tune parameters. Do AB testing. After performing all these steps with your cool statistics and mathematics knowledge as a data scientist, you then deploy your model to production and then start collecting insight or start doing predictive analysis. These kinds of insights and predictive analysis helps you drive business decision. As in the case of restaurant, we said that we should run a special promotion in New York restaurant. It could be deciding the price of inventory like where do you want to open your next store. It could be anything. There are so many things that you can do with this. There are real life examples where data science is used heavily. For example, Amazon uses data science to give you product recommendations. The video recommendations on Amazon Prime. It will use all your past data as well as for example, it might use your location data to figure out the household income in that particular region. And based on that, it might give you a product suggestion. In healthcare industry, data coming from variable devices could be useful in doing predictive analysis of what is the chance that you are going to have a heart disease or a respiratory problem based on the heart rate that is it is measuring and based on the sleep quality that it is measuring. In finance, the biggest use case is fraud detection. Nowadays if there is a fraudulent transaction, then you get a message immediately. Credit card companies use advanced algorithms to figure out if the transaction is fraud or not. In shipping industry companies like UPS and FedEx uses data science to figure out the best route between two destinations. There are so many other use cases, but these were just the few that we discussed. I hope that clarifies what data science is. This video we are going to do something different where I want all of you to post a comment below saying your definition of data science. I mean you can use poetry or a very you can define data science in a very creative way. And I will pick one comment, the best comment which I like and I will give you a phone call and have a 15 minute conversation with you. And we can discuss various topic. I can help you answer any questions on data science, machine learning, any career advice, etc. So post a comment below. Also I have another video for call me campaign. Go there and fill out the Google form. I will put the Google form link in this video description as well. And then put your name, the comment that you are posting below in that form. And I will pick one comment, one best comment and I will give you a phone call. Thank you.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": "What is Data Science",
+            "start": 0.0,
+            "end": 5.4,
+            "text": " We are going to look into what is data science by using a very simple example today."
+        },
+        {
+            "id": 1,
+            "lecture_title": "What is Data Science",
+            "start": 5.4,
+            "end": 9.68,
+            "text": " Let's say you own a restaurant business and you have restaurants in New York and San"
+        },
+        {
+            "id": 2,
+            "lecture_title": "What is Data Science",
+            "start": 9.68,
+            "end": 10.96,
+            "text": " Diego."
+        },
+        {
+            "id": 3,
+            "lecture_title": "What is Data Science",
+            "start": 10.96,
+            "end": 15.32,
+            "text": " As a business owner, your local managers are sending you monthly sales number in the"
+        },
+        {
+            "id": 4,
+            "lecture_title": "What is Data Science",
+            "start": 15.32,
+            "end": 17.16,
+            "text": " excel file."
+        },
+        {
+            "id": 5,
+            "lecture_title": "What is Data Science",
+            "start": 17.16,
+            "end": 22.06,
+            "text": " One approach you might take to measure the health of your business is plot a side-by-side"
+        },
+        {
+            "id": 6,
+            "lecture_title": "What is Data Science",
+            "start": 22.06,
+            "end": 25.36,
+            "text": " bar chart to measure the monthly sales numbers."
+        },
+        {
+            "id": 7,
+            "lecture_title": "What is Data Science",
+            "start": 25.36,
+            "end": 29.32,
+            "text": " And by looking at it, you immediately realize that New York restaurant is not doing good"
+        },
+        {
+            "id": 8,
+            "lecture_title": "What is Data Science",
+            "start": 29.32,
+            "end": 31.44,
+            "text": " during summer months."
+        },
+        {
+            "id": 9,
+            "lecture_title": "What is Data Science",
+            "start": 31.44,
+            "end": 36.5,
+            "text": " This simple visualization help you make a business decision that maybe during the month"
+        },
+        {
+            "id": 10,
+            "lecture_title": "What is Data Science",
+            "start": 36.5,
+            "end": 41.68,
+            "text": " of summer, I need to run a spatial promotion in New York restaurant."
+        },
+        {
+            "id": 11,
+            "lecture_title": "What is Data Science",
+            "start": 41.68,
+            "end": 44.56,
+            "text": " So what happened here is you had data."
+        },
+        {
+            "id": 12,
+            "lecture_title": "What is Data Science",
+            "start": 44.56,
+            "end": 50.68,
+            "text": " You use a technology which is excel file and bar charts to come up with the insight"
+        },
+        {
+            "id": 13,
+            "lecture_title": "What is Data Science",
+            "start": 50.68,
+            "end": 55.36,
+            "text": " that New York restaurant is not performing good in summer months, which help you drive"
+        },
+        {
+            "id": 14,
+            "lecture_title": "What is Data Science",
+            "start": 55.36,
+            "end": 59.72,
+            "text": " a business decision that you should run a spatial promotion during summer months in"
+        },
+        {
+            "id": 15,
+            "lecture_title": "What is Data Science",
+            "start": 59.72,
+            "end": 61.64,
+            "text": " New York restaurants."
+        },
+        {
+            "id": 16,
+            "lecture_title": "What is Data Science",
+            "start": 61.64,
+            "end": 63.6,
+            "text": " This is called data science."
+        },
+        {
+            "id": 17,
+            "lecture_title": "What is Data Science",
+            "start": 63.6,
+            "end": 69.28,
+            "text": " Data science is a process of getting insights from your data using technology."
+        },
+        {
+            "id": 18,
+            "lecture_title": "What is Data Science",
+            "start": 69.28,
+            "end": 73.08,
+            "text": " You just realize that you don't need to do machine learning and deep learning in order"
+        },
+        {
+            "id": 19,
+            "lecture_title": "What is Data Science",
+            "start": 73.08,
+            "end": 74.92,
+            "text": " to be a data scientist."
+        },
+        {
+            "id": 20,
+            "lecture_title": "What is Data Science",
+            "start": 74.92,
+            "end": 77.72,
+            "text": " You can do data science in excel file as well."
+        },
+        {
+            "id": 21,
+            "lecture_title": "What is Data Science",
+            "start": 77.72,
+            "end": 79.88,
+            "text": " That's what people used to do before."
+        },
+        {
+            "id": 22,
+            "lecture_title": "What is Data Science",
+            "start": 79.88,
+            "end": 84.32,
+            "text": " But in last few years, the volume of data has increased too much because of evolution"
+        },
+        {
+            "id": 23,
+            "lecture_title": "What is Data Science",
+            "start": 84.32,
+            "end": 88.63999999999999,
+            "text": " of internet, data coming from smart devices and social media."
+        },
+        {
+            "id": 24,
+            "lecture_title": "What is Data Science",
+            "start": 88.63999999999999,
+            "end": 95.08,
+            "text": " So now Microsoft excel cannot work on this huge volume of data because data is not data."
+        },
+        {
+            "id": 25,
+            "lecture_title": "What is Data Science",
+            "start": 95.08,
+            "end": 98.16,
+            "text": " It is big data."
+        },
+        {
+            "id": 26,
+            "lecture_title": "What is Data Science",
+            "start": 98.16,
+            "end": 104.56,
+            "text": " So for big data, you need advanced technology and tools such as Python and R. These are the"
+        },
+        {
+            "id": 27,
+            "lecture_title": "What is Data Science",
+            "start": 104.56,
+            "end": 110.72,
+            "text": " programming languages that data scientists use to perform the data analysis."
+        },
+        {
+            "id": 28,
+            "lecture_title": "What is Data Science",
+            "start": 110.72,
+            "end": 115.67999999999999,
+            "text": " For data store and distributed computing, you need Apache Hadoop and Apache Spark."
+        },
+        {
+            "id": 29,
+            "lecture_title": "What is Data Science",
+            "start": 115.67999999999999,
+            "end": 121.52,
+            "text": " For visualization, you need tabloop, power BI, matplotlib, Jupiter notebook."
+        },
+        {
+            "id": 30,
+            "lecture_title": "What is Data Science",
+            "start": 121.52,
+            "end": 127.52,
+            "text": " And for deep learning, you might need a TensorFlow, PyTorch or even a psychic learn."
+        },
+        {
+            "id": 31,
+            "lecture_title": "What is Data Science",
+            "start": 127.52,
+            "end": 134.07999999999998,
+            "text": " So all these advanced tools help you analyze the big data in a very effective way."
+        },
+        {
+            "id": 32,
+            "lecture_title": "What is Data Science",
+            "start": 134.07999999999998,
+            "end": 139.76,
+            "text": " And as a data scientist, this will help you draw insights in a little convenient way."
+        },
+        {
+            "id": 33,
+            "lecture_title": "What is Data Science",
+            "start": 139.76,
+            "end": 144.51999999999998,
+            "text": " So if you are a data scientist working in an organization, your typical data science"
+        },
+        {
+            "id": 34,
+            "lecture_title": "What is Data Science",
+            "start": 144.51999999999998,
+            "end": 146.84,
+            "text": " project will look something like this."
+        },
+        {
+            "id": 35,
+            "lecture_title": "What is Data Science",
+            "start": 146.84,
+            "end": 149.2,
+            "text": " It always starts with a business problem."
+        },
+        {
+            "id": 36,
+            "lecture_title": "What is Data Science",
+            "start": 149.2,
+            "end": 154.16,
+            "text": " UN business manager will work out the requirements and what kind of problem you are trying to solve"
+        },
+        {
+            "id": 37,
+            "lecture_title": "What is Data Science",
+            "start": 154.16,
+            "end": 155.79999999999998,
+            "text": " first."
+        },
+        {
+            "id": 38,
+            "lecture_title": "What is Data Science",
+            "start": 155.79999999999998,
+            "end": 158.64,
+            "text": " Based on that, the second step will be data collection."
+        },
+        {
+            "id": 39,
+            "lecture_title": "What is Data Science",
+            "start": 158.64,
+            "end": 164.51999999999998,
+            "text": " In the case of restaurant example, it was individual restaurant managers sending the monthly"
+        },
+        {
+            "id": 40,
+            "lecture_title": "What is Data Science",
+            "start": 164.51999999999998,
+            "end": 167.32,
+            "text": " sales data in the excel file."
+        },
+        {
+            "id": 41,
+            "lecture_title": "What is Data Science",
+            "start": 167.32,
+            "end": 168.32,
+            "text": " It could be something else."
+        },
+        {
+            "id": 42,
+            "lecture_title": "What is Data Science",
+            "start": 168.32,
+            "end": 172.12,
+            "text": " If you are trying to solve deep learning problem, then you might have to collect the data"
+        },
+        {
+            "id": 43,
+            "lecture_title": "What is Data Science",
+            "start": 172.12,
+            "end": 177.23999999999998,
+            "text": " from internet or some third party vendor or from in house."
+        },
+        {
+            "id": 44,
+            "lecture_title": "What is Data Science",
+            "start": 177.23999999999998,
+            "end": 183.07999999999998,
+            "text": " Once the data collection step is over, the third step is data cleaning and data exploration."
+        },
+        {
+            "id": 45,
+            "lecture_title": "What is Data Science",
+            "start": 183.07999999999998,
+            "end": 187.48,
+            "text": " In restaurant example, we draw a bar chart to do data visualization."
+        },
+        {
+            "id": 46,
+            "lecture_title": "What is Data Science",
+            "start": 187.48,
+            "end": 191.88,
+            "text": " In other cases, you might have to clean data because data is not always perfect."
+        },
+        {
+            "id": 47,
+            "lecture_title": "What is Data Science",
+            "start": 191.88,
+            "end": 194.6,
+            "text": " There might be outliers, there might be errors."
+        },
+        {
+            "id": 48,
+            "lecture_title": "What is Data Science",
+            "start": 194.6,
+            "end": 201.51999999999998,
+            "text": " So using various tools, as a data scientist, you clean that error and remove the outliers"
+        },
+        {
+            "id": 49,
+            "lecture_title": "What is Data Science",
+            "start": 201.51999999999998,
+            "end": 205.35999999999999,
+            "text": " and make data ready for the next step."
+        },
+        {
+            "id": 50,
+            "lecture_title": "What is Data Science",
+            "start": 205.35999999999999,
+            "end": 209.79999999999998,
+            "text": " Data cleaning is a very important step in the data science process and that's where most"
+        },
+        {
+            "id": 51,
+            "lecture_title": "What is Data Science",
+            "start": 209.79999999999998,
+            "end": 212.51999999999998,
+            "text": " of the data scientists spend their time on."
+        },
+        {
+            "id": 52,
+            "lecture_title": "What is Data Science",
+            "start": 212.51999999999998,
+            "end": 216.56,
+            "text": " The next step after data cleaning and visualization is building a model."
+        },
+        {
+            "id": 53,
+            "lecture_title": "What is Data Science",
+            "start": 216.56,
+            "end": 220.32,
+            "text": " Now if your problem is simple, you don't have to build the model."
+        },
+        {
+            "id": 54,
+            "lecture_title": "What is Data Science",
+            "start": 220.32,
+            "end": 224.04,
+            "text": " You can just do a simple visualization and draw some insights."
+        },
+        {
+            "id": 55,
+            "lecture_title": "What is Data Science",
+            "start": 224.12,
+            "end": 228.12,
+            "text": " For complex problems, you have to build a machine learning model."
+        },
+        {
+            "id": 56,
+            "lecture_title": "What is Data Science",
+            "start": 228.12,
+            "end": 234.35999999999999,
+            "text": " So you might try different machine learning models and then try to measure the performance."
+        },
+        {
+            "id": 57,
+            "lecture_title": "What is Data Science",
+            "start": 234.35999999999999,
+            "end": 238.44,
+            "text": " Use grid search CV to hyper tune parameters."
+        },
+        {
+            "id": 58,
+            "lecture_title": "What is Data Science",
+            "start": 238.44,
+            "end": 240.56,
+            "text": " Do AB testing."
+        },
+        {
+            "id": 59,
+            "lecture_title": "What is Data Science",
+            "start": 240.56,
+            "end": 245.79999999999998,
+            "text": " After performing all these steps with your cool statistics and mathematics knowledge as"
+        },
+        {
+            "id": 60,
+            "lecture_title": "What is Data Science",
+            "start": 245.79999999999998,
+            "end": 251.07999999999998,
+            "text": " a data scientist, you then deploy your model to production and then start collecting"
+        },
+        {
+            "id": 61,
+            "lecture_title": "What is Data Science",
+            "start": 251.08,
+            "end": 254.88000000000002,
+            "text": " insight or start doing predictive analysis."
+        },
+        {
+            "id": 62,
+            "lecture_title": "What is Data Science",
+            "start": 254.88000000000002,
+            "end": 259.12,
+            "text": " These kinds of insights and predictive analysis helps you drive business decision."
+        },
+        {
+            "id": 63,
+            "lecture_title": "What is Data Science",
+            "start": 259.12,
+            "end": 263.84000000000003,
+            "text": " As in the case of restaurant, we said that we should run a special promotion in New York"
+        },
+        {
+            "id": 64,
+            "lecture_title": "What is Data Science",
+            "start": 263.84000000000003,
+            "end": 265.44,
+            "text": " restaurant."
+        },
+        {
+            "id": 65,
+            "lecture_title": "What is Data Science",
+            "start": 265.44,
+            "end": 269.32,
+            "text": " It could be deciding the price of inventory like where do you want to open your next"
+        },
+        {
+            "id": 66,
+            "lecture_title": "What is Data Science",
+            "start": 269.32,
+            "end": 270.6,
+            "text": " store."
+        },
+        {
+            "id": 67,
+            "lecture_title": "What is Data Science",
+            "start": 270.6,
+            "end": 271.6,
+            "text": " It could be anything."
+        },
+        {
+            "id": 68,
+            "lecture_title": "What is Data Science",
+            "start": 271.6,
+            "end": 275.92,
+            "text": " There are so many things that you can do with this."
+        },
+        {
+            "id": 69,
+            "lecture_title": "What is Data Science",
+            "start": 275.92,
+            "end": 279.96000000000004,
+            "text": " There are real life examples where data science is used heavily."
+        },
+        {
+            "id": 70,
+            "lecture_title": "What is Data Science",
+            "start": 279.96,
+            "end": 284.56,
+            "text": " For example, Amazon uses data science to give you product recommendations."
+        },
+        {
+            "id": 71,
+            "lecture_title": "What is Data Science",
+            "start": 284.56,
+            "end": 287.84,
+            "text": " The video recommendations on Amazon Prime."
+        },
+        {
+            "id": 72,
+            "lecture_title": "What is Data Science",
+            "start": 287.84,
+            "end": 293.28,
+            "text": " It will use all your past data as well as for example, it might use your location data"
+        },
+        {
+            "id": 73,
+            "lecture_title": "What is Data Science",
+            "start": 293.28,
+            "end": 297.76,
+            "text": " to figure out the household income in that particular region."
+        },
+        {
+            "id": 74,
+            "lecture_title": "What is Data Science",
+            "start": 297.76,
+            "end": 300.91999999999996,
+            "text": " And based on that, it might give you a product suggestion."
+        },
+        {
+            "id": 75,
+            "lecture_title": "What is Data Science",
+            "start": 300.91999999999996,
+            "end": 306.03999999999996,
+            "text": " In healthcare industry, data coming from variable devices could be useful in doing predictive"
+        },
+        {
+            "id": 76,
+            "lecture_title": "What is Data Science",
+            "start": 306.04,
+            "end": 312.20000000000005,
+            "text": " analysis of what is the chance that you are going to have a heart disease or a respiratory"
+        },
+        {
+            "id": 77,
+            "lecture_title": "What is Data Science",
+            "start": 312.20000000000005,
+            "end": 317.68,
+            "text": " problem based on the heart rate that is it is measuring and based on the sleep quality"
+        },
+        {
+            "id": 78,
+            "lecture_title": "What is Data Science",
+            "start": 317.68,
+            "end": 319.6,
+            "text": " that it is measuring."
+        },
+        {
+            "id": 79,
+            "lecture_title": "What is Data Science",
+            "start": 319.6,
+            "end": 322.72,
+            "text": " In finance, the biggest use case is fraud detection."
+        },
+        {
+            "id": 80,
+            "lecture_title": "What is Data Science",
+            "start": 322.72,
+            "end": 328.6,
+            "text": " Nowadays if there is a fraudulent transaction, then you get a message immediately."
+        },
+        {
+            "id": 81,
+            "lecture_title": "What is Data Science",
+            "start": 328.6,
+            "end": 334.48,
+            "text": " Credit card companies use advanced algorithms to figure out if the transaction is fraud or"
+        },
+        {
+            "id": 82,
+            "lecture_title": "What is Data Science",
+            "start": 334.48,
+            "end": 335.48,
+            "text": " not."
+        },
+        {
+            "id": 83,
+            "lecture_title": "What is Data Science",
+            "start": 335.56,
+            "end": 340.20000000000005,
+            "text": " In shipping industry companies like UPS and FedEx uses data science to figure out the"
+        },
+        {
+            "id": 84,
+            "lecture_title": "What is Data Science",
+            "start": 340.20000000000005,
+            "end": 344.0,
+            "text": " best route between two destinations."
+        },
+        {
+            "id": 85,
+            "lecture_title": "What is Data Science",
+            "start": 344.0,
+            "end": 349.0,
+            "text": " There are so many other use cases, but these were just the few that we discussed."
+        },
+        {
+            "id": 86,
+            "lecture_title": "What is Data Science",
+            "start": 349.0,
+            "end": 352.04,
+            "text": " I hope that clarifies what data science is."
+        },
+        {
+            "id": 87,
+            "lecture_title": "What is Data Science",
+            "start": 352.04,
+            "end": 356.64000000000004,
+            "text": " This video we are going to do something different where I want all of you to post a comment"
+        },
+        {
+            "id": 88,
+            "lecture_title": "What is Data Science",
+            "start": 356.64000000000004,
+            "end": 360.48,
+            "text": " below saying your definition of data science."
+        },
+        {
+            "id": 89,
+            "lecture_title": "What is Data Science",
+            "start": 360.48,
+            "end": 367.64000000000004,
+            "text": " I mean you can use poetry or a very you can define data science in a very creative way."
+        },
+        {
+            "id": 90,
+            "lecture_title": "What is Data Science",
+            "start": 367.64000000000004,
+            "end": 373.0,
+            "text": " And I will pick one comment, the best comment which I like and I will give you a phone call"
+        },
+        {
+            "id": 91,
+            "lecture_title": "What is Data Science",
+            "start": 373.0,
+            "end": 376.16,
+            "text": " and have a 15 minute conversation with you."
+        },
+        {
+            "id": 92,
+            "lecture_title": "What is Data Science",
+            "start": 376.16,
+            "end": 377.68,
+            "text": " And we can discuss various topic."
+        },
+        {
+            "id": 93,
+            "lecture_title": "What is Data Science",
+            "start": 377.68,
+            "end": 382.68,
+            "text": " I can help you answer any questions on data science, machine learning, any career advice,"
+        },
+        {
+            "id": 94,
+            "lecture_title": "What is Data Science",
+            "start": 382.68,
+            "end": 384.24,
+            "text": " etc."
+        },
+        {
+            "id": 95,
+            "lecture_title": "What is Data Science",
+            "start": 384.24,
+            "end": 386.04,
+            "text": " So post a comment below."
+        },
+        {
+            "id": 96,
+            "lecture_title": "What is Data Science",
+            "start": 386.04,
+            "end": 389.20000000000005,
+            "text": " Also I have another video for call me campaign."
+        },
+        {
+            "id": 97,
+            "lecture_title": "What is Data Science",
+            "start": 389.20000000000005,
+            "end": 392.0,
+            "text": " Go there and fill out the Google form."
+        },
+        {
+            "id": 98,
+            "lecture_title": "What is Data Science",
+            "start": 392.0,
+            "end": 396.72,
+            "text": " I will put the Google form link in this video description as well."
+        },
+        {
+            "id": 99,
+            "lecture_title": "What is Data Science",
+            "start": 396.72,
+            "end": 401.40000000000003,
+            "text": " And then put your name, the comment that you are posting below in that form."
+        },
+        {
+            "id": 100,
+            "lecture_title": "What is Data Science",
+            "start": 401.40000000000003,
+            "end": 405.36,
+            "text": " And I will pick one comment, one best comment and I will give you a phone call."
+        },
+        {
+            "id": 101,
+            "lecture_title": "What is Data Science",
+            "start": 405.36,
+            "end": 405.76,
+            "text": " Thank you."
+        }
+    ]
+}

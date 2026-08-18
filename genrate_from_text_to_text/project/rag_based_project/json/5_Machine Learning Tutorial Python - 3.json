@@ -1,0 +1,754 @@
+{
+    "text": " We are going to look into linear regression with multiple variables also known as multi-variate regression. Using this we are going to predict the home prices in monotone shape, New Jersey. Here in this table I have various metrics available such as area, bedroom, age. And these are the factors that the ultimate price depends on. In the previous tutorial we looked at simple linear regression with one variable where price was dependent only on area. But now we are making our problem little more complex by adding bedrooms and age because as we know in normal life the home price depends on multiple factors not just the square foot area. After we build a model we are going to predict prices of these two homes. Okay. Now before we tackle any machine learning problem the first thing that needs to be done is we need to carefully analyze our data set or our training data. When I look at this data set the first thing I notice is there is a data point missing here. So we have to do something to handle this missing data point. Another thing that I notice is there is a linear relationship between each of these factors and our target variable which is price. For example as the home gets older the price tends to go down. Here I have 3200 square feet home with 18 years of age and the price is more than 600,000. Whereas I have a little bigger home here 3600 square feet but since the age is more the price is less than the one whose square foot area is less. Okay. Similarly as the area and number of bedroom goes up the price also tends to go up. So overall by analysis we can say that for this data set we can use linear regression safely. Okay. If we go into a math a little bit then our linear equation will look something like this where price is dependent on three factors area bedroom age and these three factors are called independent variables or features. Features is a term that you will hear often while going through machine learning material. It is nothing but an independent variable and the price is a dependent variable. M1m2 and M3 are called coefficients and B is an intercept. It can be generalized into this equation where you can have n number of independent variables. I just have three here but you can have more than three. Now the topics that we are going to cover during this tutorial is first we'll look into how to handle that missing data point and then I will build a model in a Python code. All right. Now let's go back to our Jupyter notebook. So Jupyter notebook is something I'm using to write my code. You can use pva charm or any other IDE of your choice. I have a CSV file here where I have all my home prices along with these factors. So the first thing I have done here is imported necessary modules and then I am going to load my data into pandas data frame. Home prices dot CSV. If you don't know about pandas data frame then I have a separate pandas tutorial. Pandas is extremely useful while doing machine learning. So I highly recommend that if you don't know about it already. Okay. So now I have my data frame ready and I can see this null data point and I need to handle it. So the way I'm thinking I will handle this is I will take a median of this entire column and put it here. Since number of bedrooms are missing taking median seems like a safe assumption. All right. So first thing I will do here is calculate the median and how do you calculate the median of bedrooms. So df dot bedrooms will give you pandas series and when you do this it gives you a median. Now you have three bedrooms appearing two times. That's why it's giving the average of it which is 3.5. I just want to keep it in the whole number and for that I will just import a math model. And I will say median bed rooms is equal to mat dot floor and the median bedrooms would be three. Okay. And the way I fill this columns and a values is using fill and a function. The fill and a function is available on pandas series. So df dot bedrooms will give you one column which is nothing but a pandas series. On that I call fill and a function and I want to fill all and a values with this median number. So you can see that I got a new series where this nn value is now replaced with a median number. I need to assign this back to original series so that my data frame gets updated and when I print my data frame I can see my data frame looks much better. So our data pre-processing step is over. So again to summarize before applying any machine learning model you need to pre-process your data. You need to clean your data because data is always messy. There are problems with it. So you need to fix there's kind of prepare your data and then apply your actual machine learning model using that data you train the model. Okay. So now my data frame looks good. I am all set to train my model. So the first thing I am going to do is create a linear regression object. So I have import a linear model here and using this I will create a linear regression class object. The object got created fine. Now I will call fit method. So you will use this fit method often and this method is used to train your model using your training set. Here my training set is a data frame. So if you want to create a data frame using your existing data frame you can use this syntax of using two brackets. Okay. And my independent variables are area bedrooms and age. And my target variable is price. When I execute this my model is now ready. Once it is ready it's a good idea to take a look at the coefficients. So the coefficients I got was this just to summarize what these coefficients are in this equation m1m2 and m3 are coefficients. So this is m1 this is m2 and this is m3. Now you will wonder where is my intercept. Intercept is stored in another variable called intercept. So this number is this b. So once we have m1m2m3 you have area bedrooms age which are your independent variables. Now you can calculate the price. So here I can say predict. So I can predict a home price of a home whose dimensions are this. So 300 3000 square foot three bedroom and 40 year old. So 3340 that's what I am going to supply here. 3340 and I found find the price to be this much. So this home is you can see that the price of the 3000 square foot home here is 565000 but here you got it much less. And the reason is I think mainly age. So here it is like 40 year old versus this home is 15 year old. So if I make it 15 year I will get around it is little bit skewed but you get the ballpark number so the price is this and now I want to know how it can create this price. So it is coefficient coefficient multiplied by your square foot plus another coefficient multiplied by your bedrooms, the third coefficient multiplied by the age. Here it is missing an intercept so we need to add intercept also plus intercept and when you do that you get that price right here because of rounding factor is not showing the full value but it is essentially the same price. Similarly you can predict the price of the home where the values of those factors is 2500, 4 and 5 2500, 4 bedroom, only 5 year old. This home is very new so I expect the price to be little higher than average. But here you can see that 58, 588,000 is the price. For this home which was 2600 the price was 550 but this home's price is more and it is because this home was 20 year old whereas this home is only 5 year old and it has one more bedroom. See this guy had only 3 bedrooms. So you can see how different factors play a significant role. Okay that's all I had now we are going to do an exercise so the exercise is for you guys to practice what you have learned in this tutorial. I have this CSV file which contains a hiring data for a form. Here based on the experience the written test score and the personal interview score candidate Celery is decided and I have some past data. Using this data you have to build a model for your HR department where they can feed in experience and various scores and they can get some idea on what kind of Celery they need to offer to a candidate. Now in this data set you will find few interesting things. First of all in experience these two cells don't have values so you can just assume them to be zero. Here also that is one data point missing. Here you shouldn't assume it to be zero maybe take a median here. And also usually linear regression models work on numbers whereas here I have a string so the experience again is the number is just that our data set contains word for that particular number. For this you can use Python's word to number model to convert that string into a number. All right so just do peep install and use the model. All right and using this what you're going to do is figure out the Celery for two candidates who has these statistics. So one candidate has two years experience scored nine and six in two tests. Second candidate an excellent guy, 12 years experience scored 10 out of 10 in both of it. And you have to find out recommended Celery for these two candidates. If you go to my GitHub page let me go to my GitHub page. I have all the tutorials available in my GitHub so you should go and download it. So here this notebook is whatever I just went through and in the exercise folder I have a CSV file which you should download and try to practice on your own and then you can compare your answer or to this notebook where I have provided the entire solution. But don't get tempted too much and don't go and just start looking at the solution. First you should try to solve on your own. All right so that's all I had for this tutorial. Thank you very much.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 0.0,
+            "end": 6.32,
+            "text": " We are going to look into linear regression with multiple variables also known as multi-variate regression."
+        },
+        {
+            "id": 1,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 6.32,
+            "end": 12.0,
+            "text": " Using this we are going to predict the home prices in monotone shape, New Jersey."
+        },
+        {
+            "id": 2,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 12.0,
+            "end": 18.8,
+            "text": " Here in this table I have various metrics available such as area, bedroom, age."
+        },
+        {
+            "id": 3,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 18.8,
+            "end": 22.6,
+            "text": " And these are the factors that the ultimate price depends on."
+        },
+        {
+            "id": 4,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 22.6,
+            "end": 29.68,
+            "text": " In the previous tutorial we looked at simple linear regression with one variable where price was dependent only on area."
+        },
+        {
+            "id": 5,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 29.759999999999998,
+            "end": 35.36,
+            "text": " But now we are making our problem little more complex by adding bedrooms and age because"
+        },
+        {
+            "id": 6,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 35.36,
+            "end": 41.04,
+            "text": " as we know in normal life the home price depends on multiple factors not just the square foot area."
+        },
+        {
+            "id": 7,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 41.04,
+            "end": 46.72,
+            "text": " After we build a model we are going to predict prices of these two homes."
+        },
+        {
+            "id": 8,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 46.72,
+            "end": 54.96,
+            "text": " Okay. Now before we tackle any machine learning problem the first thing that needs to be done is"
+        },
+        {
+            "id": 9,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 54.96,
+            "end": 60.480000000000004,
+            "text": " we need to carefully analyze our data set or our training data."
+        },
+        {
+            "id": 10,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 61.36,
+            "end": 66.24,
+            "text": " When I look at this data set the first thing I notice is there is a data point missing here."
+        },
+        {
+            "id": 11,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 66.24,
+            "end": 70.08,
+            "text": " So we have to do something to handle this missing data point."
+        },
+        {
+            "id": 12,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 70.64,
+            "end": 77.2,
+            "text": " Another thing that I notice is there is a linear relationship between each of these factors"
+        },
+        {
+            "id": 13,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 77.76,
+            "end": 80.08,
+            "text": " and our target variable which is price."
+        },
+        {
+            "id": 14,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 80.72,
+            "end": 86.56,
+            "text": " For example as the home gets older the price tends to go down."
+        },
+        {
+            "id": 15,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 87.2,
+            "end": 95.12,
+            "text": " Here I have 3200 square feet home with 18 years of age and the price is more than 600,000."
+        },
+        {
+            "id": 16,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 95.84,
+            "end": 103.68,
+            "text": " Whereas I have a little bigger home here 3600 square feet but since the age is more the price"
+        },
+        {
+            "id": 17,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 103.68,
+            "end": 107.12,
+            "text": " is less than the one whose square foot area is less."
+        },
+        {
+            "id": 18,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 107.84,
+            "end": 116.24000000000001,
+            "text": " Okay. Similarly as the area and number of bedroom goes up the price also tends to go up."
+        },
+        {
+            "id": 19,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 116.96000000000001,
+            "end": 125.76,
+            "text": " So overall by analysis we can say that for this data set we can use linear regression safely."
+        },
+        {
+            "id": 20,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 125.76,
+            "end": 132.4,
+            "text": " Okay. If we go into a math a little bit then our linear equation will look something like this"
+        },
+        {
+            "id": 21,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 133.04,
+            "end": 139.6,
+            "text": " where price is dependent on three factors area bedroom age and these three factors are called"
+        },
+        {
+            "id": 22,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 140.08,
+            "end": 145.92000000000002,
+            "text": " independent variables or features. Features is a term that you will hear often while going through"
+        },
+        {
+            "id": 23,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 145.92000000000002,
+            "end": 152.56,
+            "text": " machine learning material. It is nothing but an independent variable and the price is a dependent"
+        },
+        {
+            "id": 24,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 152.56,
+            "end": 159.36,
+            "text": " variable. M1m2 and M3 are called coefficients and B is an intercept."
+        },
+        {
+            "id": 25,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 160.96,
+            "end": 166.72,
+            "text": " It can be generalized into this equation where you can have n number of independent variables."
+        },
+        {
+            "id": 26,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 166.72,
+            "end": 170.08,
+            "text": " I just have three here but you can have more than three."
+        },
+        {
+            "id": 27,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 170.08,
+            "end": 174.88,
+            "text": " Now the topics that we are going to cover during this tutorial is first we'll look into how to"
+        },
+        {
+            "id": 28,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 174.88,
+            "end": 181.28,
+            "text": " handle that missing data point and then I will build a model in a Python code."
+        },
+        {
+            "id": 29,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 181.36,
+            "end": 190.08,
+            "text": " All right. Now let's go back to our Jupyter notebook. So Jupyter notebook is something I'm"
+        },
+        {
+            "id": 30,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 190.08,
+            "end": 197.76,
+            "text": " using to write my code. You can use pva charm or any other IDE of your choice. I have a CSV file here"
+        },
+        {
+            "id": 31,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 198.88,
+            "end": 205.84,
+            "text": " where I have all my home prices along with these factors. So the first thing I have done here is"
+        },
+        {
+            "id": 32,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 205.84,
+            "end": 214.0,
+            "text": " imported necessary modules and then I am going to load my data into pandas data frame."
+        },
+        {
+            "id": 33,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 216.08,
+            "end": 223.28,
+            "text": " Home prices dot CSV. If you don't know about pandas data frame then I have a separate pandas"
+        },
+        {
+            "id": 34,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 223.28,
+            "end": 230.08,
+            "text": " tutorial. Pandas is extremely useful while doing machine learning. So I highly recommend that"
+        },
+        {
+            "id": 35,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 230.08,
+            "end": 236.8,
+            "text": " if you don't know about it already. Okay. So now I have my data frame ready and I can see this"
+        },
+        {
+            "id": 36,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 236.8,
+            "end": 244.16000000000003,
+            "text": " null data point and I need to handle it. So the way I'm thinking I will handle this is I will"
+        },
+        {
+            "id": 37,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 244.16000000000003,
+            "end": 250.16000000000003,
+            "text": " take a median of this entire column and put it here. Since number of bedrooms are missing"
+        },
+        {
+            "id": 38,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 250.16000000000003,
+            "end": 258.96000000000004,
+            "text": " taking median seems like a safe assumption. All right. So first thing I will do here is calculate"
+        },
+        {
+            "id": 39,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 258.96,
+            "end": 265.28,
+            "text": " the median and how do you calculate the median of bedrooms. So df dot bedrooms will give you"
+        },
+        {
+            "id": 40,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 265.28,
+            "end": 273.68,
+            "text": " pandas series and when you do this it gives you a median. Now you have three bedrooms appearing"
+        },
+        {
+            "id": 41,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 273.68,
+            "end": 279.52,
+            "text": " two times. That's why it's giving the average of it which is 3.5. I just want to keep it in"
+        },
+        {
+            "id": 42,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 279.52,
+            "end": 286.64,
+            "text": " the whole number and for that I will just import a math model."
+        },
+        {
+            "id": 43,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 289.03999999999996,
+            "end": 295.52,
+            "text": " And I will say median bed rooms is equal to mat dot floor"
+        },
+        {
+            "id": 44,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 295.76,
+            "end": 310.79999999999995,
+            "text": " and the median bedrooms would be three. Okay. And the way I fill this columns and a values"
+        },
+        {
+            "id": 45,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 311.52,
+            "end": 319.03999999999996,
+            "text": " is using fill and a function. The fill and a function is available on pandas series. So df dot"
+        },
+        {
+            "id": 46,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 319.04,
+            "end": 326.16,
+            "text": " bedrooms will give you one column which is nothing but a pandas series. On that I call fill and a"
+        },
+        {
+            "id": 47,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 326.16,
+            "end": 335.04,
+            "text": " function and I want to fill all and a values with this median number. So you can see that I got a"
+        },
+        {
+            "id": 48,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 335.04,
+            "end": 342.64000000000004,
+            "text": " new series where this nn value is now replaced with a median number. I need to assign this back to"
+        },
+        {
+            "id": 49,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 342.64,
+            "end": 348.96,
+            "text": " original series so that my data frame gets updated and when I print my data frame I can see my"
+        },
+        {
+            "id": 50,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 348.96,
+            "end": 355.76,
+            "text": " data frame looks much better. So our data pre-processing step is over. So again to summarize"
+        },
+        {
+            "id": 51,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 356.8,
+            "end": 363.52,
+            "text": " before applying any machine learning model you need to pre-process your data. You need to"
+        },
+        {
+            "id": 52,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 363.52,
+            "end": 368.4,
+            "text": " clean your data because data is always messy. There are problems with it. So you need to fix"
+        },
+        {
+            "id": 53,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 368.4,
+            "end": 375.28,
+            "text": " there's kind of prepare your data and then apply your actual machine learning model using that"
+        },
+        {
+            "id": 54,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 375.28,
+            "end": 382.47999999999996,
+            "text": " data you train the model. Okay. So now my data frame looks good. I am all set to train my model."
+        },
+        {
+            "id": 55,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 382.47999999999996,
+            "end": 389.84,
+            "text": " So the first thing I am going to do is create a linear regression object. So I have import a linear"
+        },
+        {
+            "id": 56,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 389.84,
+            "end": 398.15999999999997,
+            "text": " model here and using this I will create a linear regression class object."
+        },
+        {
+            "id": 57,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 400.88,
+            "end": 409.12,
+            "text": " The object got created fine. Now I will call fit method. So you will use this fit method often"
+        },
+        {
+            "id": 58,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 409.12,
+            "end": 416.0,
+            "text": " and this method is used to train your model using your training set. Here my training set is"
+        },
+        {
+            "id": 59,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 416.24,
+            "end": 426.48,
+            "text": " a data frame. So if you want to create a data frame using your existing data frame you can use"
+        },
+        {
+            "id": 60,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 426.48,
+            "end": 439.36,
+            "text": " this syntax of using two brackets. Okay. And my independent variables are area bedrooms"
+        },
+        {
+            "id": 61,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 440.08000000000004,
+            "end": 453.52000000000004,
+            "text": " and age. And my target variable is price. When I execute this my model is now ready."
+        },
+        {
+            "id": 62,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 454.24,
+            "end": 460.08000000000004,
+            "text": " Once it is ready it's a good idea to take a look at the coefficients."
+        },
+        {
+            "id": 63,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 460.96,
+            "end": 469.91999999999996,
+            "text": " So the coefficients I got was this just to summarize what these coefficients are in this"
+        },
+        {
+            "id": 64,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 469.91999999999996,
+            "end": 479.52,
+            "text": " equation m1m2 and m3 are coefficients. So this is m1 this is m2 and this is m3. Now you will wonder"
+        },
+        {
+            "id": 65,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 479.52,
+            "end": 485.2,
+            "text": " where is my intercept. Intercept is stored in another variable called intercept."
+        },
+        {
+            "id": 66,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 485.68,
+            "end": 496.71999999999997,
+            "text": " So this number is this b. So once we have m1m2m3 you have area bedrooms age which are your"
+        },
+        {
+            "id": 67,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 496.71999999999997,
+            "end": 503.2,
+            "text": " independent variables. Now you can calculate the price. So here I can say"
+        },
+        {
+            "id": 68,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 503.84,
+            "end": 517.6,
+            "text": " predict. So I can predict a home price of a home whose dimensions are this. So"
+        },
+        {
+            "id": 69,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 518.4,
+            "end": 526.4,
+            "text": " 300 3000 square foot three bedroom and 40 year old. So 3340 that's what I am going to supply here."
+        },
+        {
+            "id": 70,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 526.48,
+            "end": 546.88,
+            "text": " 3340 and I found find the price to be this much. So this home is you can see that the price of"
+        },
+        {
+            "id": 71,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 546.88,
+            "end": 556.0799999999999,
+            "text": " the 3000 square foot home here is 565000 but here you got it much less. And the reason is I"
+        },
+        {
+            "id": 72,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 556.08,
+            "end": 562.08,
+            "text": " think mainly age. So here it is like 40 year old versus this home is 15 year old."
+        },
+        {
+            "id": 73,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 563.84,
+            "end": 575.5200000000001,
+            "text": " So if I make it 15 year I will get around it is little bit skewed but you get the ballpark number"
+        },
+        {
+            "id": 74,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 576.24,
+            "end": 586.96,
+            "text": " so the price is this and now I want to know how it can create this price. So it is coefficient"
+        },
+        {
+            "id": 75,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 587.76,
+            "end": 599.28,
+            "text": " coefficient multiplied by your square foot plus another coefficient multiplied by"
+        },
+        {
+            "id": 76,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 600.16,
+            "end": 616.3199999999999,
+            "text": " your bedrooms, the third coefficient multiplied by the age. Here it is missing an intercept so we"
+        },
+        {
+            "id": 77,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 616.3199999999999,
+            "end": 624.3199999999999,
+            "text": " need to add intercept also plus intercept and when you do that you get that price right here"
+        },
+        {
+            "id": 78,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 624.5600000000001,
+            "end": 629.84,
+            "text": " because of rounding factor is not showing the full value but it is essentially the same price."
+        },
+        {
+            "id": 79,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 630.72,
+            "end": 640.5600000000001,
+            "text": " Similarly you can predict the price of the home where the values of those factors is 2500,"
+        },
+        {
+            "id": 80,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 640.5600000000001,
+            "end": 651.0400000000001,
+            "text": " 4 and 5 2500, 4 bedroom, only 5 year old. This home is very new so I expect the price to be"
+        },
+        {
+            "id": 81,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 651.68,
+            "end": 660.16,
+            "text": " little higher than average. But here you can see that 58, 588,000 is the price."
+        },
+        {
+            "id": 82,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 661.8399999999999,
+            "end": 670.0,
+            "text": " For this home which was 2600 the price was 550 but this home's price is more and it is because"
+        },
+        {
+            "id": 83,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 670.0,
+            "end": 676.24,
+            "text": " this home was 20 year old whereas this home is only 5 year old and it has one more bedroom. See"
+        },
+        {
+            "id": 84,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 676.32,
+            "end": 686.88,
+            "text": " this guy had only 3 bedrooms. So you can see how different factors play a significant role."
+        },
+        {
+            "id": 85,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 686.88,
+            "end": 693.52,
+            "text": " Okay that's all I had now we are going to do an exercise so the exercise is for you guys to practice"
+        },
+        {
+            "id": 86,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 693.52,
+            "end": 704.08,
+            "text": " what you have learned in this tutorial. I have this CSV file which contains a hiring data for a form."
+        },
+        {
+            "id": 87,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 705.0400000000001,
+            "end": 712.72,
+            "text": " Here based on the experience the written test score and the personal interview score candidate"
+        },
+        {
+            "id": 88,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 712.72,
+            "end": 720.72,
+            "text": " Celery is decided and I have some past data. Using this data you have to build a model for your HR"
+        },
+        {
+            "id": 89,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 720.72,
+            "end": 727.2800000000001,
+            "text": " department where they can feed in experience and various scores and they can get some idea on"
+        },
+        {
+            "id": 90,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 727.36,
+            "end": 734.24,
+            "text": " what kind of Celery they need to offer to a candidate. Now in this data set you will find few"
+        },
+        {
+            "id": 91,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 734.24,
+            "end": 738.8,
+            "text": " interesting things. First of all in experience these two cells don't have values so you can"
+        },
+        {
+            "id": 92,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 739.36,
+            "end": 746.0799999999999,
+            "text": " just assume them to be zero. Here also that is one data point missing. Here you shouldn't"
+        },
+        {
+            "id": 93,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 746.0799999999999,
+            "end": 753.8399999999999,
+            "text": " assume it to be zero maybe take a median here. And also usually linear regression models work on"
+        },
+        {
+            "id": 94,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 753.84,
+            "end": 760.5600000000001,
+            "text": " numbers whereas here I have a string so the experience again is the number is just that our"
+        },
+        {
+            "id": 95,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 760.5600000000001,
+            "end": 767.6800000000001,
+            "text": " data set contains word for that particular number. For this you can use Python's word to number"
+        },
+        {
+            "id": 96,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 767.6800000000001,
+            "end": 773.6800000000001,
+            "text": " model to convert that string into a number. All right so just do peep install and use the model."
+        },
+        {
+            "id": 97,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 774.16,
+            "end": 781.3599999999999,
+            "text": " All right and using this what you're going to do is figure out the"
+        },
+        {
+            "id": 98,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 784.0,
+            "end": 791.92,
+            "text": " Celery for two candidates who has these statistics. So one candidate has two years experience"
+        },
+        {
+            "id": 99,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 791.92,
+            "end": 799.1999999999999,
+            "text": " scored nine and six in two tests. Second candidate an excellent guy, 12 years experience scored 10 out"
+        },
+        {
+            "id": 100,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 799.2,
+            "end": 806.48,
+            "text": " of 10 in both of it. And you have to find out recommended Celery for these two candidates."
+        },
+        {
+            "id": 101,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 807.76,
+            "end": 817.0400000000001,
+            "text": " If you go to my GitHub page let me go to my GitHub page. I have all the tutorials available"
+        },
+        {
+            "id": 102,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 817.0400000000001,
+            "end": 825.44,
+            "text": " in my GitHub so you should go and download it. So here this notebook is whatever I just went through"
+        },
+        {
+            "id": 103,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 825.5200000000001,
+            "end": 830.6400000000001,
+            "text": " and in the exercise folder I have a CSV file which you should download and try to practice on your"
+        },
+        {
+            "id": 104,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 830.6400000000001,
+            "end": 836.8000000000001,
+            "text": " own and then you can compare your answer or to this notebook where I have provided the entire solution."
+        },
+        {
+            "id": 105,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 836.8000000000001,
+            "end": 842.24,
+            "text": " But don't get tempted too much and don't go and just start looking at the solution. First you"
+        },
+        {
+            "id": 106,
+            "lecture_title": "Machine Learning Tutorial Python - 3",
+            "start": 842.24,
+            "end": 847.44,
+            "text": " should try to solve on your own. All right so that's all I had for this tutorial. Thank you very much."
+        }
+    ]
+}

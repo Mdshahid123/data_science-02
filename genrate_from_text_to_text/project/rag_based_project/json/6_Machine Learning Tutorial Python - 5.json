@@ -1,0 +1,418 @@
+{
+    "text": " We will look into two different approaches of saving a train model to a file, which you can use later on to load the model from a file into a memory and use that to make actual predictions. Solving a problem using machine learning consists of two steps typically. The first step is training a model using your training dataset and the second step is to ask your questions to the train model which looks like a human brain and that will give you the answers. Often the size of the training dataset is pretty huge because as the size increases your model becomes more accurate. It is like if you are doing a football training and if you train yourself more and more you become more and more batter at your football game. And when your training dataset is so huge often it is in like gigabytes the training step becomes more time consuming. If you save the train model to a file you can later on use that same model to make the actual prediction. So you don't need to train it every time you want to ask these questions. So if you have it saved to a file now I don't have a training step here and I can directly ask a question. So that's what we are going to look into today we'll write a Python code to save that model to a file. Here I have a Jupyter Notebook which I used in my first tutorial of linear regression of predicting home prizes. The code here is pretty straightforward. I am loading home prizes from my CSV file and then using linear regression to make that your prediction. And here is saying that 5000 square feet home is going to cost me $859,000. So let's use Python's pickle module. Now you guys might be aware about pickle module already. It allows you to serialize your Python object into a file. So here I will use the file. So I will first save with open model pickle. And I'm going to write binary data hence I'm using WB mode in the file. So first I'm opening a file and then what I will do is I will say pickle.dump my model into this file. When I run this what actually happens is in my working directory it created this model pickle file which if I open in my not paired looks like this. This is some gibberish and it is expected to be gibberish because it's a binary file. You actually don't need to care about the content here but what you need to know is your model is saved into a file now. Now you can use the same model here. So what I can do is here I can say model is equal to pickle dump load the file. So again I have to open the file pointer. It's the same file but this time I'm using it in a read mode. And it's a binary file hence I have supplied B here. Now I have my model I will just say MP. So now I have my model loaded from a file into a memory and MP is the object. If I use now MP object to make the prediction. I want to ask what is the price of my 5000 square feet home then you can see that it will give me the same answer as I got it here at this step. So this is beautiful because now I can supply this model file to a friend of mine and I can say okay here is my trained model or a trained brain. Go use it for your actual problem. So you can ask the questions to this model and it will give the answers. There is a second approach of saving model to a file which is using SK learns job lib. So if you google SK learn model persistent you will find this link where SK learns document documentation shows how you can use job lib. So then if it is doing the same thing then what's the difference between pickle and job lib. As per the documentation if your model consists of large numpy arrays then using job lib might be more efficient. Now I have not done any profiling myself but you can go ahead and do it on your own and figure out which one you want to use. But usually people say that when you have a lot of numpy arrays job lib tends to be more efficient but essentially it gives you the same functionality. So I will first import job lib. In jibit and not book you can hit tab and it will show you the auto complete. So here there is external modules from that I will import job lib. Now the difference between job lib api and pickle api is that job lib can take the file them directly. So I have my model and I want to save that model to a file. I will say model job lib. When I execute this it saved this model to this particular file. And when I go to my working directory I will find this file here. It is just updated right now 631 is the timestamp. When I open that file into not paired I will again see some gibberish because this is also a binary file. Again you don't care about the content here what you need to know is your model is successfully saved. And you can load that model using jobblib.load, give the file name. In return you get your model object back. And that model object you can use to make actual prediction and it gives you the same answer here. What it is saving inside that binary file is different things such as for example if you look at coefficient. The coefficient is same as what I got it here. So it is saving all these essential pieces for your model. Okay that's all I had for this tutorial. I don't have any exercise today but you can go ahead and save your model using job lib and pickle into a file. And I have gone through linear regression models today but you can pretty much save any other kind of machine learning models using these two awesome models.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 0.0,
+            "end": 14.0,
+            "text": " We will look into two different approaches of saving a train model to a file, which you can use later on to load the model from a file into a memory and use that to make actual predictions."
+        },
+        {
+            "id": 1,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 14.0,
+            "end": 19.0,
+            "text": " Solving a problem using machine learning consists of two steps typically."
+        },
+        {
+            "id": 2,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 19.0,
+            "end": 33.0,
+            "text": " The first step is training a model using your training dataset and the second step is to ask your questions to the train model which looks like a human brain and that will give you the answers."
+        },
+        {
+            "id": 3,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 33.0,
+            "end": 43.0,
+            "text": " Often the size of the training dataset is pretty huge because as the size increases your model becomes more accurate."
+        },
+        {
+            "id": 4,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 43.0,
+            "end": 53.0,
+            "text": " It is like if you are doing a football training and if you train yourself more and more you become more and more batter at your football game."
+        },
+        {
+            "id": 5,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 53.0,
+            "end": 64.0,
+            "text": " And when your training dataset is so huge often it is in like gigabytes the training step becomes more time consuming."
+        },
+        {
+            "id": 6,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 64.0,
+            "end": 74.0,
+            "text": " If you save the train model to a file you can later on use that same model to make the actual prediction."
+        },
+        {
+            "id": 7,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 74.0,
+            "end": 79.0,
+            "text": " So you don't need to train it every time you want to ask these questions."
+        },
+        {
+            "id": 8,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 79.0,
+            "end": 87.0,
+            "text": " So if you have it saved to a file now I don't have a training step here and I can directly ask a question."
+        },
+        {
+            "id": 9,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 87.0,
+            "end": 94.0,
+            "text": " So that's what we are going to look into today we'll write a Python code to save that model to a file."
+        },
+        {
+            "id": 10,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 94.0,
+            "end": 103.0,
+            "text": " Here I have a Jupyter Notebook which I used in my first tutorial of linear regression of predicting home prizes."
+        },
+        {
+            "id": 11,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 103.0,
+            "end": 115.0,
+            "text": " The code here is pretty straightforward. I am loading home prizes from my CSV file and then using linear regression to make that your prediction."
+        },
+        {
+            "id": 12,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 115.0,
+            "end": 122.0,
+            "text": " And here is saying that 5000 square feet home is going to cost me $859,000."
+        },
+        {
+            "id": 13,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 122.0,
+            "end": 131.0,
+            "text": " So let's use Python's pickle module. Now you guys might be aware about pickle module already."
+        },
+        {
+            "id": 14,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 131.0,
+            "end": 136.0,
+            "text": " It allows you to serialize your Python object into a file."
+        },
+        {
+            "id": 15,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 136.0,
+            "end": 149.0,
+            "text": " So here I will use the file. So I will first save with open model pickle."
+        },
+        {
+            "id": 16,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 149.0,
+            "end": 155.0,
+            "text": " And I'm going to write binary data hence I'm using WB mode in the file."
+        },
+        {
+            "id": 17,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 155.0,
+            "end": 167.0,
+            "text": " So first I'm opening a file and then what I will do is I will say pickle.dump my model into this file."
+        },
+        {
+            "id": 18,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 167.0,
+            "end": 180.0,
+            "text": " When I run this what actually happens is in my working directory it created this model pickle file which if I open in my not paired looks like this."
+        },
+        {
+            "id": 19,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 180.0,
+            "end": 186.0,
+            "text": " This is some gibberish and it is expected to be gibberish because it's a binary file."
+        },
+        {
+            "id": 20,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 186.0,
+            "end": 196.0,
+            "text": " You actually don't need to care about the content here but what you need to know is your model is saved into a file now."
+        },
+        {
+            "id": 21,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 196.0,
+            "end": 200.0,
+            "text": " Now you can use the same model here."
+        },
+        {
+            "id": 22,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 200.0,
+            "end": 212.0,
+            "text": " So what I can do is here I can say model is equal to pickle dump load the file."
+        },
+        {
+            "id": 23,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 212.0,
+            "end": 218.0,
+            "text": " So again I have to open the file pointer."
+        },
+        {
+            "id": 24,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 218.0,
+            "end": 224.0,
+            "text": " It's the same file but this time I'm using it in a read mode."
+        },
+        {
+            "id": 25,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 224.0,
+            "end": 239.0,
+            "text": " And it's a binary file hence I have supplied B here."
+        },
+        {
+            "id": 26,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 239.0,
+            "end": 245.0,
+            "text": " Now I have my model I will just say MP."
+        },
+        {
+            "id": 27,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 245.0,
+            "end": 252.0,
+            "text": " So now I have my model loaded from a file into a memory and MP is the object."
+        },
+        {
+            "id": 28,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 252.0,
+            "end": 258.0,
+            "text": " If I use now MP object to make the prediction."
+        },
+        {
+            "id": 29,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 258.0,
+            "end": 270.0,
+            "text": " I want to ask what is the price of my 5000 square feet home then you can see that it will give me the same answer as I got it here at this step."
+        },
+        {
+            "id": 30,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 270.0,
+            "end": 281.0,
+            "text": " So this is beautiful because now I can supply this model file to a friend of mine and I can say okay here is my trained model or a trained brain."
+        },
+        {
+            "id": 31,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 281.0,
+            "end": 285.0,
+            "text": " Go use it for your actual problem."
+        },
+        {
+            "id": 32,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 285.0,
+            "end": 290.0,
+            "text": " So you can ask the questions to this model and it will give the answers."
+        },
+        {
+            "id": 33,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 290.0,
+            "end": 297.0,
+            "text": " There is a second approach of saving model to a file which is using SK learns job lib."
+        },
+        {
+            "id": 34,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 297.0,
+            "end": 310.0,
+            "text": " So if you google SK learn model persistent you will find this link where SK learns document documentation shows how you can use job lib."
+        },
+        {
+            "id": 35,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 310.0,
+            "end": 318.0,
+            "text": " So then if it is doing the same thing then what's the difference between pickle and job lib."
+        },
+        {
+            "id": 36,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 318.0,
+            "end": 328.0,
+            "text": " As per the documentation if your model consists of large numpy arrays then using job lib might be more efficient."
+        },
+        {
+            "id": 37,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 328.0,
+            "end": 335.0,
+            "text": " Now I have not done any profiling myself but you can go ahead and do it on your own and figure out which one you want to use."
+        },
+        {
+            "id": 38,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 335.0,
+            "end": 347.0,
+            "text": " But usually people say that when you have a lot of numpy arrays job lib tends to be more efficient but essentially it gives you the same functionality."
+        },
+        {
+            "id": 39,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 347.0,
+            "end": 352.0,
+            "text": " So I will first import job lib."
+        },
+        {
+            "id": 40,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 352.0,
+            "end": 358.0,
+            "text": " In jibit and not book you can hit tab and it will show you the auto complete."
+        },
+        {
+            "id": 41,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 358.0,
+            "end": 366.0,
+            "text": " So here there is external modules from that I will import job lib."
+        },
+        {
+            "id": 42,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 368.0,
+            "end": 377.0,
+            "text": " Now the difference between job lib api and pickle api is that job lib can take the file them directly."
+        },
+        {
+            "id": 43,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 377.0,
+            "end": 383.0,
+            "text": " So I have my model and I want to save that model to a file."
+        },
+        {
+            "id": 44,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 383.0,
+            "end": 387.0,
+            "text": " I will say model job lib."
+        },
+        {
+            "id": 45,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 387.0,
+            "end": 393.0,
+            "text": " When I execute this it saved this model to this particular file."
+        },
+        {
+            "id": 46,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 393.0,
+            "end": 397.0,
+            "text": " And when I go to my working directory I will find this file here."
+        },
+        {
+            "id": 47,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 397.0,
+            "end": 401.0,
+            "text": " It is just updated right now 631 is the timestamp."
+        },
+        {
+            "id": 48,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 401.0,
+            "end": 412.0,
+            "text": " When I open that file into not paired I will again see some gibberish because this is also a binary file."
+        },
+        {
+            "id": 49,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 412.0,
+            "end": 418.0,
+            "text": " Again you don't care about the content here what you need to know is your model is successfully saved."
+        },
+        {
+            "id": 50,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 418.0,
+            "end": 429.0,
+            "text": " And you can load that model using jobblib.load, give the file name."
+        },
+        {
+            "id": 51,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 429.0,
+            "end": 435.0,
+            "text": " In return you get your model object back."
+        },
+        {
+            "id": 52,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 435.0,
+            "end": 446.0,
+            "text": " And that model object you can use to make actual prediction and it gives you the same answer here."
+        },
+        {
+            "id": 53,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 446.0,
+            "end": 456.0,
+            "text": " What it is saving inside that binary file is different things such as for example if you look at coefficient."
+        },
+        {
+            "id": 54,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 456.0,
+            "end": 461.0,
+            "text": " The coefficient is same as what I got it here."
+        },
+        {
+            "id": 55,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 461.0,
+            "end": 468.0,
+            "text": " So it is saving all these essential pieces for your model."
+        },
+        {
+            "id": 56,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 468.0,
+            "end": 471.0,
+            "text": " Okay that's all I had for this tutorial."
+        },
+        {
+            "id": 57,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 471.0,
+            "end": 479.0,
+            "text": " I don't have any exercise today but you can go ahead and save your model using job lib and pickle into a file."
+        },
+        {
+            "id": 58,
+            "lecture_title": "Machine Learning Tutorial Python - 5",
+            "start": 479.0,
+            "end": 492.0,
+            "text": " And I have gone through linear regression models today but you can pretty much save any other kind of machine learning models using these two awesome models."
+        }
+    ]
+}

@@ -1,0 +1,439 @@
+{
+    "text": " Today's topic is strings and Python. Strings are used to store text data in Python. Let me show you example. So let's say you want to store ice cream. And to do that, you create a variable called text and using double quotation mark, you type in ice cream when you hit enter. What happened is this variable now contains this data called ice cream. As you see on the right hand side here in the picture, the way Python stores ice cream is it's a sequence of characters. So text starts at specific memory address and then after it's the sequence of characters stored in different memory addresses. Now using an index, you can access in user characters. So for example, if I want to access first character i in this variable, then the way I do it is using square bracket type in text square bracket 0. If I do that, I will get i. So if I want to access now, see you will do one. So each of these in user letters are stored at specific memory locations, which can be accessed using these indexes. Now you want to let's change the content of particular character. You would think what if I do this? It gives the error. So this means strings are immutable. Once you create them, you cannot change it. You can place another string into this variable, but you cannot partially change it using the index character. So just remember that strings are immutable in Python programming languages. Other programming languages such as C++, Java, they will allow you to do it, but not Python. Now what if I want to access sub-string within this main string? So let's say I want to print i. The way you do it is using the index sub-range. So i starts at 0 index and e ends at 2. But the way sub-index works is you have to give index after it. So e ends at 2. So give 3. And when you do it, you will get i here. So always remember the first index is included, whereas the second one is excluded. So whatever is the second index minus one, that's the index up to which it will go and print your sub-string. Similarly, if you want to print cream, what you'll do is you will first figure out the index of it. So it will be 0, 1, 2, 3, 4. And then you will go all of it until the end. So 5, 6, 7, 8, 9. So you're getting one more here. But what if you don't want to supply this index? And you just want to say, okay, start from 4 and go until the end. In that case, you can just omit that index. So just don't specify the index and it will assume that you want to go all the way towards the end. Similarly, if you omit the index, the starting index, then it will start from 0. So if I do this, again, I got i's. So if you don't specify anything, it will assume it's 0. If you can use double quotes and single quotes to store the text data. So for example, I can say, hello, like this. So this is defining a string using double quotes. Or I can use single quote for doing the same thing. They both are same thing. There's just no difference. This could be useful, especially if you have single or double quotes as part of your string itself. For example, if I have a string called let's learn Python. So let's I will say let's learn Python. If I do something like this, where I use single quotation to as a as a boundary of my string and I have a quote within my string itself, if I do it, it will give an error. Why? Because it is thinking that this is the end of the string. Whereas my intention is to make this whole thing one single string. So in situation like this, I would always use double quotes outside and then internally you can use as many single quotes as you want and it won't give you any problem. Similarly, if you have double quote inside your string, use single quote outside. So let's say my hollow world has double quotes. Then I will use single quote outside. It just works. So if you print text, it will print it fine. Alright, what if now I have multi line string. Let's say I want to store my address which comprises of multiple lines and my address is let's say one purple street, New York, and I want to go to the next line. As soon as I hit enter, I will get this error. So in this situation, use triple quotes. So triple quotes, one purple street, New York is the name of my city, USA, and when it ends and it will triple quotes. And now when I print this address, you will see that it stored it fine without any issues. Now, internally, the way it stores it is, it will use a special character. So as you, if you look at internal representation of this string, it is using slas and so slas and means new line. Now, the next thing about string is you can use plus sign to concatenate two strings. So if you have a string called hello and another string called wall and if you want to join them, you just do as one plus as two. Right. Now here I want little space in between. So you can add space like this. So add a space. Alright. So plus will just join the two strings. What if I want to join number with a string? So let's say I want to say total states in USA is, oops, I made a mistake. So total states in USA. So this is my string and my number is 25. So I have another variable called num where I'm storing total numbers of states and I want to join these two. If I do s plus num, it will give me this error because Python doesn't know how to join string with an integer. So what you need to do first is convert this number into a string because Python can join two strings. So somehow converts this convert this number to a string and then join. So there is a function called STR. Very important. You will use this a lot in Python. If you do this, it will convert 25, which was a number to a string. How do I know this is a string? You because you see this quotation mark here. So now when I do s plus STR num, it will be in total states in USA is 25. Okay. So that's it. That was all about strings in Python. Thanks for watching.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": "Strings ",
+            "start": 0.0,
+            "end": 6.8,
+            "text": " Today's topic is strings and Python. Strings are used to store text data in Python."
+        },
+        {
+            "id": 1,
+            "lecture_title": "Strings ",
+            "start": 7.6000000000000005,
+            "end": 16.96,
+            "text": " Let me show you example. So let's say you want to store ice cream. And to do that, you create a"
+        },
+        {
+            "id": 2,
+            "lecture_title": "Strings ",
+            "start": 16.96,
+            "end": 23.52,
+            "text": " variable called text and using double quotation mark, you type in ice cream when you hit enter."
+        },
+        {
+            "id": 3,
+            "lecture_title": "Strings ",
+            "start": 24.0,
+            "end": 28.16,
+            "text": " What happened is this variable now contains this data called ice cream."
+        },
+        {
+            "id": 4,
+            "lecture_title": "Strings ",
+            "start": 28.72,
+            "end": 34.32,
+            "text": " As you see on the right hand side here in the picture, the way Python stores ice cream is"
+        },
+        {
+            "id": 5,
+            "lecture_title": "Strings ",
+            "start": 34.32,
+            "end": 41.36,
+            "text": " it's a sequence of characters. So text starts at specific memory address and then after it's"
+        },
+        {
+            "id": 6,
+            "lecture_title": "Strings ",
+            "start": 41.36,
+            "end": 46.08,
+            "text": " the sequence of characters stored in different memory addresses. Now using an index, you can"
+        },
+        {
+            "id": 7,
+            "lecture_title": "Strings ",
+            "start": 46.08,
+            "end": 52.64,
+            "text": " access in user characters. So for example, if I want to access first character i in this"
+        },
+        {
+            "id": 8,
+            "lecture_title": "Strings ",
+            "start": 52.64,
+            "end": 59.44,
+            "text": " variable, then the way I do it is using square bracket type in text square bracket 0. If I do"
+        },
+        {
+            "id": 9,
+            "lecture_title": "Strings ",
+            "start": 59.44,
+            "end": 67.76,
+            "text": " that, I will get i. So if I want to access now, see you will do one. So each of these in user"
+        },
+        {
+            "id": 10,
+            "lecture_title": "Strings ",
+            "start": 67.76,
+            "end": 72.8,
+            "text": " letters are stored at specific memory locations, which can be accessed using these indexes."
+        },
+        {
+            "id": 11,
+            "lecture_title": "Strings ",
+            "start": 74.08,
+            "end": 82.0,
+            "text": " Now you want to let's change the content of particular character. You would think what if I do this?"
+        },
+        {
+            "id": 12,
+            "lecture_title": "Strings ",
+            "start": 83.6,
+            "end": 90.0,
+            "text": " It gives the error. So this means strings are immutable. Once you create them, you cannot change it."
+        },
+        {
+            "id": 13,
+            "lecture_title": "Strings ",
+            "start": 90.0,
+            "end": 96.16,
+            "text": " You can place another string into this variable, but you cannot partially change it using the index"
+        },
+        {
+            "id": 14,
+            "lecture_title": "Strings ",
+            "start": 96.16,
+            "end": 100.88,
+            "text": " character. So just remember that strings are immutable in Python programming languages. Other"
+        },
+        {
+            "id": 15,
+            "lecture_title": "Strings ",
+            "start": 100.88,
+            "end": 107.36,
+            "text": " programming languages such as C++, Java, they will allow you to do it, but not Python. Now what if I"
+        },
+        {
+            "id": 16,
+            "lecture_title": "Strings ",
+            "start": 107.36,
+            "end": 114.48,
+            "text": " want to access sub-string within this main string? So let's say I want to print i. The way you do it"
+        },
+        {
+            "id": 17,
+            "lecture_title": "Strings ",
+            "start": 114.48,
+            "end": 123.28,
+            "text": " is using the index sub-range. So i starts at 0 index and e ends at 2. But the way sub-index works"
+        },
+        {
+            "id": 18,
+            "lecture_title": "Strings ",
+            "start": 123.28,
+            "end": 129.92,
+            "text": " is you have to give index after it. So e ends at 2. So give 3. And when you do it, you will get i"
+        },
+        {
+            "id": 19,
+            "lecture_title": "Strings ",
+            "start": 129.92,
+            "end": 136.56,
+            "text": " here. So always remember the first index is included, whereas the second one is excluded. So whatever"
+        },
+        {
+            "id": 20,
+            "lecture_title": "Strings ",
+            "start": 136.56,
+            "end": 142.48,
+            "text": " is the second index minus one, that's the index up to which it will go and print your sub-string."
+        },
+        {
+            "id": 21,
+            "lecture_title": "Strings ",
+            "start": 142.48,
+            "end": 147.52,
+            "text": " Similarly, if you want to print cream, what you'll do is you will first figure out the index of it."
+        },
+        {
+            "id": 22,
+            "lecture_title": "Strings ",
+            "start": 147.52,
+            "end": 157.2,
+            "text": " So it will be 0, 1, 2, 3, 4. And then you will go all of it until the end. So 5, 6, 7, 8, 9. So"
+        },
+        {
+            "id": 23,
+            "lecture_title": "Strings ",
+            "start": 158.4,
+            "end": 163.84,
+            "text": " you're getting one more here. But what if you don't want to supply this index? And you just want to say,"
+        },
+        {
+            "id": 24,
+            "lecture_title": "Strings ",
+            "start": 163.92000000000002,
+            "end": 170.48000000000002,
+            "text": " okay, start from 4 and go until the end. In that case, you can just omit that index. So just"
+        },
+        {
+            "id": 25,
+            "lecture_title": "Strings ",
+            "start": 170.48000000000002,
+            "end": 174.96,
+            "text": " don't specify the index and it will assume that you want to go all the way towards the end."
+        },
+        {
+            "id": 26,
+            "lecture_title": "Strings ",
+            "start": 174.96,
+            "end": 181.04,
+            "text": " Similarly, if you omit the index, the starting index, then it will start from 0. So if I do this,"
+        },
+        {
+            "id": 27,
+            "lecture_title": "Strings ",
+            "start": 181.76,
+            "end": 187.92000000000002,
+            "text": " again, I got i's. So if you don't specify anything, it will assume it's 0. If you can use"
+        },
+        {
+            "id": 28,
+            "lecture_title": "Strings ",
+            "start": 187.92,
+            "end": 193.35999999999999,
+            "text": " double quotes and single quotes to store the text data. So for example, I can say,"
+        },
+        {
+            "id": 29,
+            "lecture_title": "Strings ",
+            "start": 194.88,
+            "end": 202.07999999999998,
+            "text": " hello, like this. So this is defining a string using double quotes. Or I can use single quote"
+        },
+        {
+            "id": 30,
+            "lecture_title": "Strings ",
+            "start": 203.2,
+            "end": 208.88,
+            "text": " for doing the same thing. They both are same thing. There's just no difference. This could be"
+        },
+        {
+            "id": 31,
+            "lecture_title": "Strings ",
+            "start": 208.88,
+            "end": 214.23999999999998,
+            "text": " useful, especially if you have single or double quotes as part of your string itself. For example,"
+        },
+        {
+            "id": 32,
+            "lecture_title": "Strings ",
+            "start": 214.32000000000002,
+            "end": 227.60000000000002,
+            "text": " if I have a string called let's learn Python. So let's I will say let's learn Python. If I do"
+        },
+        {
+            "id": 33,
+            "lecture_title": "Strings ",
+            "start": 227.60000000000002,
+            "end": 233.36,
+            "text": " something like this, where I use single quotation to as a as a boundary of my string and I have a"
+        },
+        {
+            "id": 34,
+            "lecture_title": "Strings ",
+            "start": 233.36,
+            "end": 240.32000000000002,
+            "text": " quote within my string itself, if I do it, it will give an error. Why? Because it is thinking that"
+        },
+        {
+            "id": 35,
+            "lecture_title": "Strings ",
+            "start": 240.4,
+            "end": 246.95999999999998,
+            "text": " this is the end of the string. Whereas my intention is to make this whole thing one single string."
+        },
+        {
+            "id": 36,
+            "lecture_title": "Strings ",
+            "start": 246.95999999999998,
+            "end": 253.12,
+            "text": " So in situation like this, I would always use double quotes outside and then internally you can"
+        },
+        {
+            "id": 37,
+            "lecture_title": "Strings ",
+            "start": 253.12,
+            "end": 258.64,
+            "text": " use as many single quotes as you want and it won't give you any problem. Similarly, if you have"
+        },
+        {
+            "id": 38,
+            "lecture_title": "Strings ",
+            "start": 259.44,
+            "end": 267.92,
+            "text": " double quote inside your string, use single quote outside. So let's say my hollow world has"
+        },
+        {
+            "id": 39,
+            "lecture_title": "Strings ",
+            "start": 267.92,
+            "end": 273.36,
+            "text": " double quotes. Then I will use single quote outside. It just works. So if you print text, it will"
+        },
+        {
+            "id": 40,
+            "lecture_title": "Strings ",
+            "start": 273.36,
+            "end": 280.0,
+            "text": " print it fine. Alright, what if now I have multi line string. Let's say I want to store my address"
+        },
+        {
+            "id": 41,
+            "lecture_title": "Strings ",
+            "start": 280.0,
+            "end": 286.48,
+            "text": " which comprises of multiple lines and my address is let's say one purple street, New York,"
+        },
+        {
+            "id": 42,
+            "lecture_title": "Strings ",
+            "start": 286.48,
+            "end": 294.56,
+            "text": " and I want to go to the next line. As soon as I hit enter, I will get this error. So in this situation,"
+        },
+        {
+            "id": 43,
+            "lecture_title": "Strings ",
+            "start": 294.56,
+            "end": 305.28000000000003,
+            "text": " use triple quotes. So triple quotes, one purple street, New York is the name of my city, USA,"
+        },
+        {
+            "id": 44,
+            "lecture_title": "Strings ",
+            "start": 305.28000000000003,
+            "end": 312.56,
+            "text": " and when it ends and it will triple quotes. And now when I print this address, you will see that"
+        },
+        {
+            "id": 45,
+            "lecture_title": "Strings ",
+            "start": 312.56,
+            "end": 319.12,
+            "text": " it stored it fine without any issues. Now, internally, the way it stores it is, it will use a"
+        },
+        {
+            "id": 46,
+            "lecture_title": "Strings ",
+            "start": 319.12,
+            "end": 324.48,
+            "text": " special character. So as you, if you look at internal representation of this string, it is using"
+        },
+        {
+            "id": 47,
+            "lecture_title": "Strings ",
+            "start": 324.48,
+            "end": 332.32,
+            "text": " slas and so slas and means new line. Now, the next thing about string is you can use plus sign to"
+        },
+        {
+            "id": 48,
+            "lecture_title": "Strings ",
+            "start": 332.32,
+            "end": 340.24,
+            "text": " concatenate two strings. So if you have a string called hello and another string called"
+        },
+        {
+            "id": 49,
+            "lecture_title": "Strings ",
+            "start": 341.04,
+            "end": 347.36,
+            "text": " wall and if you want to join them, you just do as one plus as two. Right. Now here I want"
+        },
+        {
+            "id": 50,
+            "lecture_title": "Strings ",
+            "start": 347.44,
+            "end": 352.08000000000004,
+            "text": " little space in between. So you can add space like this. So add a space."
+        },
+        {
+            "id": 51,
+            "lecture_title": "Strings ",
+            "start": 354.24,
+            "end": 360.24,
+            "text": " Alright. So plus will just join the two strings. What if I want to join number with a string?"
+        },
+        {
+            "id": 52,
+            "lecture_title": "Strings ",
+            "start": 360.24,
+            "end": 376.08000000000004,
+            "text": " So let's say I want to say total states in USA is, oops, I made a mistake. So total states in"
+        },
+        {
+            "id": 53,
+            "lecture_title": "Strings ",
+            "start": 376.08,
+            "end": 382.96,
+            "text": " USA. So this is my string and my number is 25. So I have another variable called num where I'm"
+        },
+        {
+            "id": 54,
+            "lecture_title": "Strings ",
+            "start": 382.96,
+            "end": 389.36,
+            "text": " storing total numbers of states and I want to join these two. If I do s plus num, it will give me"
+        },
+        {
+            "id": 55,
+            "lecture_title": "Strings ",
+            "start": 389.36,
+            "end": 395.36,
+            "text": " this error because Python doesn't know how to join string with an integer. So what you need to do"
+        },
+        {
+            "id": 56,
+            "lecture_title": "Strings ",
+            "start": 395.36,
+            "end": 402.15999999999997,
+            "text": " first is convert this number into a string because Python can join two strings. So somehow"
+        },
+        {
+            "id": 57,
+            "lecture_title": "Strings ",
+            "start": 402.16,
+            "end": 406.48,
+            "text": " converts this convert this number to a string and then join. So there is a function called"
+        },
+        {
+            "id": 58,
+            "lecture_title": "Strings ",
+            "start": 406.48,
+            "end": 413.6,
+            "text": " STR. Very important. You will use this a lot in Python. If you do this, it will convert 25,"
+        },
+        {
+            "id": 59,
+            "lecture_title": "Strings ",
+            "start": 413.6,
+            "end": 418.64000000000004,
+            "text": " which was a number to a string. How do I know this is a string? You because you see this quotation"
+        },
+        {
+            "id": 60,
+            "lecture_title": "Strings ",
+            "start": 418.64000000000004,
+            "end": 428.32000000000005,
+            "text": " mark here. So now when I do s plus STR num, it will be in total states in USA is 25. Okay. So that's it."
+        },
+        {
+            "id": 61,
+            "lecture_title": "Strings ",
+            "start": 428.32,
+            "end": 438.32,
+            "text": " That was all about strings in Python. Thanks for watching."
+        }
+    ]
+}

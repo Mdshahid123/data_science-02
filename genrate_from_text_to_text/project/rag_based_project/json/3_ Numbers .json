@@ -1,0 +1,985 @@
+{
+    "text": " Today's topic is numbers in Python. Numbers are very important ingredient of any program. I cannot think of any software program in the world which doesn't use numbers. So they are extremely important. Now in Python, you can use Python programming language as a calculator. So let me demonstrate that to you by doing some simple mathematical operations. So for example, you want to do addition of these two numbers. You can do it like this. So just type in two numbers and plus sign in between. If you want to do subtraction, you can do subtraction. You can do division like this. So for division, you will use this last sign. If you want to do multiplication, you will use star sign and it will multiply two numbers. Now if you want to find a remainder of a division, then you will use a person to sign. So for example, I want to divide 11 by 2 and I want to find out the remainder. For that, you will use person to sign like this. And you can guess what will be the answer. Okay, I think you guessed it right. So 11 divided by 2 is like 2 into 5 is 10 and the remainder will be 1. You can also find the power of any number. So for example, you want to find 3 to the power of 2. Then the way you do that is by using 2 star sign 2 times. So it will do this. So 3 to the power of 2 is 9. Guess what will be the answer of this? This 2 to the power of 4. Ah, 16. Okay. So when you are doing any number manipulation, when you're writing any Python program, normally you would create variables to store these numbers and you will do these mathematical operations on those variables. Okay. So let me, let me demonstrate this by having a simple problem. So for example, you want to travel from New York to Baltimore and then from Baltimore to Pittsburgh and you that know the distance between these cities. Now you want to find out the total distance. So the way you do it is you first create a variable to store the distance between New York City to Baltimore. That's it is 188 miles. So I just created a variable called this and assign value 188 to it. Then you create another variable to store the distance between Baltimore to Pittsburgh and let's say this is 247 miles. Okay. So to find out the total distance, you create another variable called total distance and you just assign those first two variables to it. So when I do like this and if I print the total distance, it will tell me the total distance that I will be traveling during my journey. Okay. Another interesting problem could be let's say if you're driving at 65 miles per hour and you want to find the total time that you will spend in your journey and we're just assuming you're not taking any breaks. You're like a super human being. You don't need any breaks. You can just constantly drive. Okay. So in that case, again, create another variable for your miles per hour speed. So MPH is equal to 65. This is your miles per hour. And to find out the time, you create another variable called time and say time equal to total distance. If you have total distance and if you have miles per hour, how do you find out the time? Right. It's a simple math. It is distance divided by the speed. So distance divided by miles per hour is your time. It's just a simple high school math or school math. So when you say time, it prints this number. So you see, it's 6.69 hours. Now it is printing it with a lot higher decimal precision. You see like after dot, you see so many decimal points. If you want to see like just for simplicity, if you want to see like two decimal points, you can use this round function. So in Python, there is this function called round where the first argument is, as you see it in the tooltip, it's a number. So your number is time and how many decimal points you want to see. So you can say two, so it is showing it. As you see, like after dot, you now see only two decimal points, one, two. If you want to see like three decimal points precision, you can do this. And it will show you three decimal points. Okay. So just to summarize, you can do all the basic mathematical operations in Python using these operator signs. Also, there are two kind of numbers in Python. One is integer, which is like a whole number. So for example, 435, 1624, all these are integer numbers because they don't have a fractional part to it. Whereas this number is called a float number because it has a fractional part. It's not a whole number basically. It has a fraction to it. So just remember this thing, that two types of numbers, integers and floats. All right. Now, let me show you something interesting. So if I do, let's say if I want to add, and if I do this kind of operation, just take a pose and think about what will be the answer, what will be the expected output. Okay. All right. So I'm just about to hit enter and you will see in a moment what it prints. Now, what were you expecting? Some of you might be expecting that it will do 10 plus 2, which is 12. And then it will multiply it by 3. So 12 into 3 will be 36, but that's not what it printed. Why? Well, the reason is the way Python works is it has a priority on certain mathematical operations. So for example, in this case, it will do two multiplied by three first. So two multiplied by three is six. And then it will add it to 10. So 10 plus six is 16. If you want to do what you expect there, which is 10 plus 2 and then multiply by 3, you need to use brackets. So opening bracket 10 plus 2 closing bracket cross 3. So by providing these brackets, you are telling your programming platform that I want the mathematical operation to happen in this order. 10 plus 2 and then 3. Now you get 36. Okay. Cool. Now, let me show you one more interesting thing. So six minus 5.7. Again, take a pause and think what will be the answer. It's really easy to guess that right? It should be 0.3. But let's see what happens. Who? Why the hell I got this answer? Why is it not 0.3? Well, there is an answer. So in any programming language, when you try to store floating number, it ultimately numbers are stored in binary format, which is a sequence of 0 and 1. And the way floating numbers are stored, they always lose the accuracy. So there is no precise way to store floating numbers. Hence, you will get this kind of behavior. And this is not just with Python, this is with any programming languages. And it's expected. So it's not a bug or anything. It is an expected output. So if you want to again see 0.3, then use rounding number, rounding function. So just say around this particular number by two decimal points and you get 0.3. Okay. So that was all about numbers. Thanks for watching.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": " Numbers ",
+            "start": 0.0,
+            "end": 2.7,
+            "text": " Today's topic is numbers in Python."
+        },
+        {
+            "id": 1,
+            "lecture_title": " Numbers ",
+            "start": 2.7,
+            "end": 6.7,
+            "text": " Numbers are very important ingredient of any program."
+        },
+        {
+            "id": 2,
+            "lecture_title": " Numbers ",
+            "start": 6.7,
+            "end": 11.200000000000001,
+            "text": " I cannot think of any software program in the world which doesn't use numbers."
+        },
+        {
+            "id": 3,
+            "lecture_title": " Numbers ",
+            "start": 11.200000000000001,
+            "end": 13.200000000000001,
+            "text": " So they are extremely important."
+        },
+        {
+            "id": 4,
+            "lecture_title": " Numbers ",
+            "start": 13.200000000000001,
+            "end": 20.5,
+            "text": " Now in Python, you can use Python programming language as a calculator."
+        },
+        {
+            "id": 5,
+            "lecture_title": " Numbers ",
+            "start": 20.5,
+            "end": 25.5,
+            "text": " So let me demonstrate that to you by doing some simple mathematical operations."
+        },
+        {
+            "id": 6,
+            "lecture_title": " Numbers ",
+            "start": 25.5,
+            "end": 29.0,
+            "text": " So for example, you want to do addition of these two numbers."
+        },
+        {
+            "id": 7,
+            "lecture_title": " Numbers ",
+            "start": 29.5,
+            "end": 30.6,
+            "text": " You can do it like this."
+        },
+        {
+            "id": 8,
+            "lecture_title": " Numbers ",
+            "start": 30.6,
+            "end": 34.5,
+            "text": " So just type in two numbers and plus sign in between."
+        },
+        {
+            "id": 9,
+            "lecture_title": " Numbers ",
+            "start": 34.5,
+            "end": 38.0,
+            "text": " If you want to do subtraction, you can do subtraction."
+        },
+        {
+            "id": 10,
+            "lecture_title": " Numbers ",
+            "start": 38.0,
+            "end": 40.7,
+            "text": " You can do division like this."
+        },
+        {
+            "id": 11,
+            "lecture_title": " Numbers ",
+            "start": 40.7,
+            "end": 44.2,
+            "text": " So for division, you will use this last sign."
+        },
+        {
+            "id": 12,
+            "lecture_title": " Numbers ",
+            "start": 44.2,
+            "end": 51.2,
+            "text": " If you want to do multiplication, you will use star sign and it will multiply two numbers."
+        },
+        {
+            "id": 13,
+            "lecture_title": " Numbers ",
+            "start": 51.2,
+            "end": 58.2,
+            "text": " Now if you want to find a remainder of a division,"
+        },
+        {
+            "id": 14,
+            "lecture_title": " Numbers ",
+            "start": 58.2,
+            "end": 60.900000000000006,
+            "text": " then you will use a person to sign."
+        },
+        {
+            "id": 15,
+            "lecture_title": " Numbers ",
+            "start": 60.900000000000006,
+            "end": 65.4,
+            "text": " So for example, I want to divide 11 by 2"
+        },
+        {
+            "id": 16,
+            "lecture_title": " Numbers ",
+            "start": 65.4,
+            "end": 67.4,
+            "text": " and I want to find out the remainder."
+        },
+        {
+            "id": 17,
+            "lecture_title": " Numbers ",
+            "start": 67.4,
+            "end": 70.7,
+            "text": " For that, you will use person to sign like this."
+        },
+        {
+            "id": 18,
+            "lecture_title": " Numbers ",
+            "start": 70.7,
+            "end": 74.4,
+            "text": " And you can guess what will be the answer."
+        },
+        {
+            "id": 19,
+            "lecture_title": " Numbers ",
+            "start": 74.4,
+            "end": 76.9,
+            "text": " Okay, I think you guessed it right."
+        },
+        {
+            "id": 20,
+            "lecture_title": " Numbers ",
+            "start": 76.9,
+            "end": 82.4,
+            "text": " So 11 divided by 2 is like 2 into 5 is 10 and the remainder will be 1."
+        },
+        {
+            "id": 21,
+            "lecture_title": " Numbers ",
+            "start": 82.4,
+            "end": 86.2,
+            "text": " You can also find the power of any number."
+        },
+        {
+            "id": 22,
+            "lecture_title": " Numbers ",
+            "start": 86.2,
+            "end": 90.4,
+            "text": " So for example, you want to find 3 to the power of 2."
+        },
+        {
+            "id": 23,
+            "lecture_title": " Numbers ",
+            "start": 90.4,
+            "end": 95.4,
+            "text": " Then the way you do that is by using 2 star sign 2 times."
+        },
+        {
+            "id": 24,
+            "lecture_title": " Numbers ",
+            "start": 96.60000000000001,
+            "end": 98.60000000000001,
+            "text": " So it will do this."
+        },
+        {
+            "id": 25,
+            "lecture_title": " Numbers ",
+            "start": 98.60000000000001,
+            "end": 101.60000000000001,
+            "text": " So 3 to the power of 2 is 9."
+        },
+        {
+            "id": 26,
+            "lecture_title": " Numbers ",
+            "start": 104.60000000000001,
+            "end": 106.4,
+            "text": " Guess what will be the answer of this?"
+        },
+        {
+            "id": 27,
+            "lecture_title": " Numbers ",
+            "start": 106.4,
+            "end": 108.80000000000001,
+            "text": " This 2 to the power of 4."
+        },
+        {
+            "id": 28,
+            "lecture_title": " Numbers ",
+            "start": 110.4,
+            "end": 112.2,
+            "text": " Ah, 16."
+        },
+        {
+            "id": 29,
+            "lecture_title": " Numbers ",
+            "start": 113.2,
+            "end": 113.80000000000001,
+            "text": " Okay."
+        },
+        {
+            "id": 30,
+            "lecture_title": " Numbers ",
+            "start": 114.0,
+            "end": 118.0,
+            "text": " So when you are doing any number manipulation,"
+        },
+        {
+            "id": 31,
+            "lecture_title": " Numbers ",
+            "start": 118.0,
+            "end": 123.6,
+            "text": " when you're writing any Python program, normally you would create variables"
+        },
+        {
+            "id": 32,
+            "lecture_title": " Numbers ",
+            "start": 123.6,
+            "end": 130.0,
+            "text": " to store these numbers and you will do these mathematical operations on those variables."
+        },
+        {
+            "id": 33,
+            "lecture_title": " Numbers ",
+            "start": 130.0,
+            "end": 131.0,
+            "text": " Okay."
+        },
+        {
+            "id": 34,
+            "lecture_title": " Numbers ",
+            "start": 131.0,
+            "end": 137.8,
+            "text": " So let me, let me demonstrate this by having a simple problem."
+        },
+        {
+            "id": 35,
+            "lecture_title": " Numbers ",
+            "start": 137.8,
+            "end": 141.6,
+            "text": " So for example, you want to travel from New York to Baltimore"
+        },
+        {
+            "id": 36,
+            "lecture_title": " Numbers ",
+            "start": 141.79999999999998,
+            "end": 147.6,
+            "text": " and then from Baltimore to Pittsburgh and you that know the distance between these cities."
+        },
+        {
+            "id": 37,
+            "lecture_title": " Numbers ",
+            "start": 147.6,
+            "end": 149.79999999999998,
+            "text": " Now you want to find out the total distance."
+        },
+        {
+            "id": 38,
+            "lecture_title": " Numbers ",
+            "start": 149.79999999999998,
+            "end": 157.79999999999998,
+            "text": " So the way you do it is you first create a variable to store the distance between New York City to Baltimore."
+        },
+        {
+            "id": 39,
+            "lecture_title": " Numbers ",
+            "start": 157.79999999999998,
+            "end": 160.0,
+            "text": " That's it is 188 miles."
+        },
+        {
+            "id": 40,
+            "lecture_title": " Numbers ",
+            "start": 161.4,
+            "end": 166.79999999999998,
+            "text": " So I just created a variable called this and assign value 188 to it."
+        },
+        {
+            "id": 41,
+            "lecture_title": " Numbers ",
+            "start": 166.79999999999998,
+            "end": 171.2,
+            "text": " Then you create another variable to store the distance between Baltimore"
+        },
+        {
+            "id": 42,
+            "lecture_title": " Numbers ",
+            "start": 171.2,
+            "end": 176.0,
+            "text": " to Pittsburgh and let's say this is 247 miles."
+        },
+        {
+            "id": 43,
+            "lecture_title": " Numbers ",
+            "start": 176.0,
+            "end": 176.6,
+            "text": " Okay."
+        },
+        {
+            "id": 44,
+            "lecture_title": " Numbers ",
+            "start": 176.6,
+            "end": 181.79999999999998,
+            "text": " So to find out the total distance, you create another variable called total distance"
+        },
+        {
+            "id": 45,
+            "lecture_title": " Numbers ",
+            "start": 181.79999999999998,
+            "end": 187.6,
+            "text": " and you just assign those first two variables to it."
+        },
+        {
+            "id": 46,
+            "lecture_title": " Numbers ",
+            "start": 187.6,
+            "end": 194.79999999999998,
+            "text": " So when I do like this and if I print the total distance,"
+        },
+        {
+            "id": 47,
+            "lecture_title": " Numbers ",
+            "start": 194.8,
+            "end": 201.4,
+            "text": " it will tell me the total distance that I will be traveling during my journey."
+        },
+        {
+            "id": 48,
+            "lecture_title": " Numbers ",
+            "start": 201.4,
+            "end": 202.4,
+            "text": " Okay."
+        },
+        {
+            "id": 49,
+            "lecture_title": " Numbers ",
+            "start": 202.4,
+            "end": 209.4,
+            "text": " Another interesting problem could be let's say if you're driving at 65 miles per hour"
+        },
+        {
+            "id": 50,
+            "lecture_title": " Numbers ",
+            "start": 209.4,
+            "end": 215.60000000000002,
+            "text": " and you want to find the total time that you will spend in your journey"
+        },
+        {
+            "id": 51,
+            "lecture_title": " Numbers ",
+            "start": 215.60000000000002,
+            "end": 218.0,
+            "text": " and we're just assuming you're not taking any breaks."
+        },
+        {
+            "id": 52,
+            "lecture_title": " Numbers ",
+            "start": 218.0,
+            "end": 220.4,
+            "text": " You're like a super human being."
+        },
+        {
+            "id": 53,
+            "lecture_title": " Numbers ",
+            "start": 220.4,
+            "end": 221.60000000000002,
+            "text": " You don't need any breaks."
+        },
+        {
+            "id": 54,
+            "lecture_title": " Numbers ",
+            "start": 221.60000000000002,
+            "end": 223.4,
+            "text": " You can just constantly drive."
+        },
+        {
+            "id": 55,
+            "lecture_title": " Numbers ",
+            "start": 223.4,
+            "end": 223.9,
+            "text": " Okay."
+        },
+        {
+            "id": 56,
+            "lecture_title": " Numbers ",
+            "start": 223.9,
+            "end": 230.1,
+            "text": " So in that case, again, create another variable for your miles per hour speed."
+        },
+        {
+            "id": 57,
+            "lecture_title": " Numbers ",
+            "start": 230.1,
+            "end": 233.1,
+            "text": " So MPH is equal to 65."
+        },
+        {
+            "id": 58,
+            "lecture_title": " Numbers ",
+            "start": 233.1,
+            "end": 235.1,
+            "text": " This is your miles per hour."
+        },
+        {
+            "id": 59,
+            "lecture_title": " Numbers ",
+            "start": 235.1,
+            "end": 243.9,
+            "text": " And to find out the time, you create another variable called time and say time equal to total distance."
+        },
+        {
+            "id": 60,
+            "lecture_title": " Numbers ",
+            "start": 243.9,
+            "end": 248.3,
+            "text": " If you have total distance and if you have miles per hour, how do you find out the time?"
+        },
+        {
+            "id": 61,
+            "lecture_title": " Numbers ",
+            "start": 248.3,
+            "end": 248.6,
+            "text": " Right."
+        },
+        {
+            "id": 62,
+            "lecture_title": " Numbers ",
+            "start": 248.6,
+            "end": 249.8,
+            "text": " It's a simple math."
+        },
+        {
+            "id": 63,
+            "lecture_title": " Numbers ",
+            "start": 249.8,
+            "end": 253.1,
+            "text": " It is distance divided by the speed."
+        },
+        {
+            "id": 64,
+            "lecture_title": " Numbers ",
+            "start": 253.1,
+            "end": 257.1,
+            "text": " So distance divided by miles per hour is your time."
+        },
+        {
+            "id": 65,
+            "lecture_title": " Numbers ",
+            "start": 257.1,
+            "end": 261.5,
+            "text": " It's just a simple high school math or school math."
+        },
+        {
+            "id": 66,
+            "lecture_title": " Numbers ",
+            "start": 261.5,
+            "end": 264.6,
+            "text": " So when you say time, it prints this number."
+        },
+        {
+            "id": 67,
+            "lecture_title": " Numbers ",
+            "start": 264.6,
+            "end": 268.6,
+            "text": " So you see, it's 6.69 hours."
+        },
+        {
+            "id": 68,
+            "lecture_title": " Numbers ",
+            "start": 268.6,
+            "end": 272.7,
+            "text": " Now it is printing it with a lot higher decimal precision."
+        },
+        {
+            "id": 69,
+            "lecture_title": " Numbers ",
+            "start": 272.7,
+            "end": 275.8,
+            "text": " You see like after dot, you see so many decimal points."
+        },
+        {
+            "id": 70,
+            "lecture_title": " Numbers ",
+            "start": 275.8,
+            "end": 278.7,
+            "text": " If you want to see like just for simplicity,"
+        },
+        {
+            "id": 71,
+            "lecture_title": " Numbers ",
+            "start": 278.8,
+            "end": 283.3,
+            "text": " if you want to see like two decimal points, you can use this round function."
+        },
+        {
+            "id": 72,
+            "lecture_title": " Numbers ",
+            "start": 283.3,
+            "end": 288.59999999999997,
+            "text": " So in Python, there is this function called round where the first argument is,"
+        },
+        {
+            "id": 73,
+            "lecture_title": " Numbers ",
+            "start": 288.59999999999997,
+            "end": 291.09999999999997,
+            "text": " as you see it in the tooltip, it's a number."
+        },
+        {
+            "id": 74,
+            "lecture_title": " Numbers ",
+            "start": 291.09999999999997,
+            "end": 295.9,
+            "text": " So your number is time and how many decimal points you want to see."
+        },
+        {
+            "id": 75,
+            "lecture_title": " Numbers ",
+            "start": 295.9,
+            "end": 297.9,
+            "text": " So you can say two,"
+        },
+        {
+            "id": 76,
+            "lecture_title": " Numbers ",
+            "start": 297.9,
+            "end": 300.4,
+            "text": " so it is showing it."
+        },
+        {
+            "id": 77,
+            "lecture_title": " Numbers ",
+            "start": 300.4,
+            "end": 304.59999999999997,
+            "text": " As you see, like after dot, you now see only two decimal points, one, two."
+        },
+        {
+            "id": 78,
+            "lecture_title": " Numbers ",
+            "start": 304.6,
+            "end": 309.40000000000003,
+            "text": " If you want to see like three decimal points precision, you can do this."
+        },
+        {
+            "id": 79,
+            "lecture_title": " Numbers ",
+            "start": 309.40000000000003,
+            "end": 311.6,
+            "text": " And it will show you three decimal points."
+        },
+        {
+            "id": 80,
+            "lecture_title": " Numbers ",
+            "start": 311.6,
+            "end": 312.6,
+            "text": " Okay."
+        },
+        {
+            "id": 81,
+            "lecture_title": " Numbers ",
+            "start": 312.6,
+            "end": 320.40000000000003,
+            "text": " So just to summarize, you can do all the basic mathematical operations in Python using these operator signs."
+        },
+        {
+            "id": 82,
+            "lecture_title": " Numbers ",
+            "start": 320.40000000000003,
+            "end": 323.90000000000003,
+            "text": " Also, there are two kind of numbers in Python."
+        },
+        {
+            "id": 83,
+            "lecture_title": " Numbers ",
+            "start": 323.90000000000003,
+            "end": 326.3,
+            "text": " One is integer, which is like a whole number."
+        },
+        {
+            "id": 84,
+            "lecture_title": " Numbers ",
+            "start": 326.3,
+            "end": 331.90000000000003,
+            "text": " So for example, 435, 1624, all these are integer numbers"
+        },
+        {
+            "id": 85,
+            "lecture_title": " Numbers ",
+            "start": 331.9,
+            "end": 334.5,
+            "text": " because they don't have a fractional part to it."
+        },
+        {
+            "id": 86,
+            "lecture_title": " Numbers ",
+            "start": 334.5,
+            "end": 340.2,
+            "text": " Whereas this number is called a float number because it has a fractional part."
+        },
+        {
+            "id": 87,
+            "lecture_title": " Numbers ",
+            "start": 340.2,
+            "end": 342.29999999999995,
+            "text": " It's not a whole number basically."
+        },
+        {
+            "id": 88,
+            "lecture_title": " Numbers ",
+            "start": 342.29999999999995,
+            "end": 344.0,
+            "text": " It has a fraction to it."
+        },
+        {
+            "id": 89,
+            "lecture_title": " Numbers ",
+            "start": 344.0,
+            "end": 349.2,
+            "text": " So just remember this thing, that two types of numbers, integers and floats."
+        },
+        {
+            "id": 90,
+            "lecture_title": " Numbers ",
+            "start": 349.2,
+            "end": 350.0,
+            "text": " All right."
+        },
+        {
+            "id": 91,
+            "lecture_title": " Numbers ",
+            "start": 350.0,
+            "end": 355.5,
+            "text": " Now, let me show you something interesting."
+        },
+        {
+            "id": 92,
+            "lecture_title": " Numbers ",
+            "start": 355.6,
+            "end": 364.1,
+            "text": " So if I do, let's say if I want to add, and if I do this kind of operation,"
+        },
+        {
+            "id": 93,
+            "lecture_title": " Numbers ",
+            "start": 364.1,
+            "end": 372.6,
+            "text": " just take a pose and think about what will be the answer, what will be the expected output."
+        },
+        {
+            "id": 94,
+            "lecture_title": " Numbers ",
+            "start": 372.6,
+            "end": 373.6,
+            "text": " Okay."
+        },
+        {
+            "id": 95,
+            "lecture_title": " Numbers ",
+            "start": 373.6,
+            "end": 375.4,
+            "text": " All right."
+        },
+        {
+            "id": 96,
+            "lecture_title": " Numbers ",
+            "start": 375.4,
+            "end": 380.4,
+            "text": " So I'm just about to hit enter and you will see in a moment what it prints."
+        },
+        {
+            "id": 97,
+            "lecture_title": " Numbers ",
+            "start": 380.4,
+            "end": 382.8,
+            "text": " Now, what were you expecting?"
+        },
+        {
+            "id": 98,
+            "lecture_title": " Numbers ",
+            "start": 383.2,
+            "end": 389.7,
+            "text": " Some of you might be expecting that it will do 10 plus 2, which is 12."
+        },
+        {
+            "id": 99,
+            "lecture_title": " Numbers ",
+            "start": 389.7,
+            "end": 391.90000000000003,
+            "text": " And then it will multiply it by 3."
+        },
+        {
+            "id": 100,
+            "lecture_title": " Numbers ",
+            "start": 391.90000000000003,
+            "end": 398.2,
+            "text": " So 12 into 3 will be 36, but that's not what it printed."
+        },
+        {
+            "id": 101,
+            "lecture_title": " Numbers ",
+            "start": 398.2,
+            "end": 399.40000000000003,
+            "text": " Why?"
+        },
+        {
+            "id": 102,
+            "lecture_title": " Numbers ",
+            "start": 399.40000000000003,
+            "end": 405.90000000000003,
+            "text": " Well, the reason is the way Python works is it has a priority on certain mathematical operations."
+        },
+        {
+            "id": 103,
+            "lecture_title": " Numbers ",
+            "start": 405.90000000000003,
+            "end": 412.2,
+            "text": " So for example, in this case, it will do two multiplied by three first."
+        },
+        {
+            "id": 104,
+            "lecture_title": " Numbers ",
+            "start": 412.3,
+            "end": 414.3,
+            "text": " So two multiplied by three is six."
+        },
+        {
+            "id": 105,
+            "lecture_title": " Numbers ",
+            "start": 414.3,
+            "end": 415.8,
+            "text": " And then it will add it to 10."
+        },
+        {
+            "id": 106,
+            "lecture_title": " Numbers ",
+            "start": 415.8,
+            "end": 418.3,
+            "text": " So 10 plus six is 16."
+        },
+        {
+            "id": 107,
+            "lecture_title": " Numbers ",
+            "start": 418.3,
+            "end": 423.09999999999997,
+            "text": " If you want to do what you expect there, which is 10 plus 2 and then multiply by 3,"
+        },
+        {
+            "id": 108,
+            "lecture_title": " Numbers ",
+            "start": 423.09999999999997,
+            "end": 425.8,
+            "text": " you need to use brackets."
+        },
+        {
+            "id": 109,
+            "lecture_title": " Numbers ",
+            "start": 425.8,
+            "end": 431.8,
+            "text": " So opening bracket 10 plus 2 closing bracket cross 3."
+        },
+        {
+            "id": 110,
+            "lecture_title": " Numbers ",
+            "start": 431.8,
+            "end": 436.59999999999997,
+            "text": " So by providing these brackets, you are telling your programming platform that"
+        },
+        {
+            "id": 111,
+            "lecture_title": " Numbers ",
+            "start": 436.59999999999997,
+            "end": 439.59999999999997,
+            "text": " I want the mathematical operation to happen in this order."
+        },
+        {
+            "id": 112,
+            "lecture_title": " Numbers ",
+            "start": 439.59999999999997,
+            "end": 442.09999999999997,
+            "text": " 10 plus 2 and then 3."
+        },
+        {
+            "id": 113,
+            "lecture_title": " Numbers ",
+            "start": 442.20000000000005,
+            "end": 444.5,
+            "text": " Now you get 36."
+        },
+        {
+            "id": 114,
+            "lecture_title": " Numbers ",
+            "start": 444.5,
+            "end": 445.70000000000005,
+            "text": " Okay."
+        },
+        {
+            "id": 115,
+            "lecture_title": " Numbers ",
+            "start": 445.70000000000005,
+            "end": 446.20000000000005,
+            "text": " Cool."
+        },
+        {
+            "id": 116,
+            "lecture_title": " Numbers ",
+            "start": 446.20000000000005,
+            "end": 449.5,
+            "text": " Now, let me show you one more interesting thing."
+        },
+        {
+            "id": 117,
+            "lecture_title": " Numbers ",
+            "start": 449.5,
+            "end": 452.6,
+            "text": " So six minus 5.7."
+        },
+        {
+            "id": 118,
+            "lecture_title": " Numbers ",
+            "start": 452.6,
+            "end": 456.8,
+            "text": " Again, take a pause and think what will be the answer."
+        },
+        {
+            "id": 119,
+            "lecture_title": " Numbers ",
+            "start": 456.8,
+            "end": 458.70000000000005,
+            "text": " It's really easy to guess that right?"
+        },
+        {
+            "id": 120,
+            "lecture_title": " Numbers ",
+            "start": 458.70000000000005,
+            "end": 461.1,
+            "text": " It should be 0.3."
+        },
+        {
+            "id": 121,
+            "lecture_title": " Numbers ",
+            "start": 461.1,
+            "end": 463.5,
+            "text": " But let's see what happens."
+        },
+        {
+            "id": 122,
+            "lecture_title": " Numbers ",
+            "start": 463.5,
+            "end": 464.5,
+            "text": " Who?"
+        },
+        {
+            "id": 123,
+            "lecture_title": " Numbers ",
+            "start": 464.5,
+            "end": 466.90000000000003,
+            "text": " Why the hell I got this answer?"
+        },
+        {
+            "id": 124,
+            "lecture_title": " Numbers ",
+            "start": 466.90000000000003,
+            "end": 468.90000000000003,
+            "text": " Why is it not 0.3?"
+        },
+        {
+            "id": 125,
+            "lecture_title": " Numbers ",
+            "start": 468.90000000000003,
+            "end": 470.70000000000005,
+            "text": " Well, there is an answer."
+        },
+        {
+            "id": 126,
+            "lecture_title": " Numbers ",
+            "start": 470.8,
+            "end": 475.59999999999997,
+            "text": " So in any programming language, when you try to store floating number,"
+        },
+        {
+            "id": 127,
+            "lecture_title": " Numbers ",
+            "start": 475.59999999999997,
+            "end": 480.59999999999997,
+            "text": " it ultimately numbers are stored in binary format, which is a sequence of 0 and 1."
+        },
+        {
+            "id": 128,
+            "lecture_title": " Numbers ",
+            "start": 480.59999999999997,
+            "end": 486.2,
+            "text": " And the way floating numbers are stored, they always lose the accuracy."
+        },
+        {
+            "id": 129,
+            "lecture_title": " Numbers ",
+            "start": 486.2,
+            "end": 489.8,
+            "text": " So there is no precise way to store floating numbers."
+        },
+        {
+            "id": 130,
+            "lecture_title": " Numbers ",
+            "start": 489.8,
+            "end": 492.59999999999997,
+            "text": " Hence, you will get this kind of behavior."
+        },
+        {
+            "id": 131,
+            "lecture_title": " Numbers ",
+            "start": 492.59999999999997,
+            "end": 496.4,
+            "text": " And this is not just with Python, this is with any programming languages."
+        },
+        {
+            "id": 132,
+            "lecture_title": " Numbers ",
+            "start": 496.4,
+            "end": 498.4,
+            "text": " And it's expected."
+        },
+        {
+            "id": 133,
+            "lecture_title": " Numbers ",
+            "start": 498.5,
+            "end": 499.7,
+            "text": " So it's not a bug or anything."
+        },
+        {
+            "id": 134,
+            "lecture_title": " Numbers ",
+            "start": 499.7,
+            "end": 501.4,
+            "text": " It is an expected output."
+        },
+        {
+            "id": 135,
+            "lecture_title": " Numbers ",
+            "start": 501.4,
+            "end": 509.2,
+            "text": " So if you want to again see 0.3, then use rounding number, rounding function."
+        },
+        {
+            "id": 136,
+            "lecture_title": " Numbers ",
+            "start": 509.2,
+            "end": 518.5,
+            "text": " So just say around this particular number by two decimal points and you get 0.3."
+        },
+        {
+            "id": 137,
+            "lecture_title": " Numbers ",
+            "start": 519.6,
+            "end": 520.6,
+            "text": " Okay."
+        },
+        {
+            "id": 138,
+            "lecture_title": " Numbers ",
+            "start": 520.6,
+            "end": 523.4,
+            "text": " So that was all about numbers."
+        },
+        {
+            "id": 139,
+            "lecture_title": " Numbers ",
+            "start": 523.4,
+            "end": 524.4,
+            "text": " Thanks for watching."
+        }
+    ]
+}

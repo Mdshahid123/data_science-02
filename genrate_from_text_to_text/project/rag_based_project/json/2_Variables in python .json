@@ -1,0 +1,341 @@
+{
+    "text": " Today's topic is variables in Python. Now, what are variables? Variables are containers that can hold any data. So you can use them to store numeric data, tax data, etc. So let's say you want to track down your monthly expenses in Python programming language. What you need to do first to solve this problem is store unusual expenses in some place and then use that place to do a sum of all those individual expenses to come up with your total expense. So we'll go ahead and create variable to store all these individual expenses. So for example, let's on rent, you are spending $1220. So what we just did here is we created this variable called rent and we placed value 1220 into it. So using assignment operator, you can put a value inside a variable. So the left hand side of the assignment operator is a variable name and right hand side is the value. Similarly, you can create variables for other items. For example, you are spending $202.5 on gas and you are spending some money on groceries. So we just created three variables. Now if you print that value, you can print it like this. So by using this statement, what you're doing is you are accessing this variable called rent and you are printing the value in it. Okay, now to calculate the total monthly expenses, all you do is just add those three things. And this is the syntax on how to do it in Python. So you created a fourth variable called total and you added all these three individual values in it. So if you print total, you will get this. Okay, now variables are called variables because the value in it can vary. So for example, now let's say, instead your rent went up and it become $1,400. So you can use the same variable as an assignment, different value. So again, the container is same. It's just that you now remove the previous value and you put the new value in it. You can also put tax data into it. So for example, now I want to store the name of those individual expense items. So you can create a variable called item and put the name item. My item to was gas and my item three was groceries. So this way, now you can just print all those items. So you can say my expense items were these. So you see like when you do this, it is printing the value inside these three variables. Now there are certain rules on variable naming conventions. So for example, you cannot use certain Python keywords like the predefined keywords as variable name. For example, true is a keyword in Python. What I mean by that is it has a specific meaning in Python. So you cannot use it as a variable name. So if you try to do that, you will get this error to get a completely stuff Python keywords. You can just Google it and you'll get a list. So don't use that list as variable names. Other than that, you cannot use facial characters in it. For example, if I create a variable like this, then also it won't work because I have plus sign here. Okay. So that was all about variable. Thanks for watching.",
+    "segements": [
+        {
+            "id": 0,
+            "lecture_title": "Variables in python ",
+            "start": 0.0,
+            "end": 2.7600000000000002,
+            "text": " Today's topic is variables in Python."
+        },
+        {
+            "id": 1,
+            "lecture_title": "Variables in python ",
+            "start": 2.7600000000000002,
+            "end": 4.5600000000000005,
+            "text": " Now, what are variables?"
+        },
+        {
+            "id": 2,
+            "lecture_title": "Variables in python ",
+            "start": 4.5600000000000005,
+            "end": 8.6,
+            "text": " Variables are containers that can hold any data."
+        },
+        {
+            "id": 3,
+            "lecture_title": "Variables in python ",
+            "start": 8.6,
+            "end": 13.3,
+            "text": " So you can use them to store numeric data, tax data, etc."
+        },
+        {
+            "id": 4,
+            "lecture_title": "Variables in python ",
+            "start": 13.3,
+            "end": 19.400000000000002,
+            "text": " So let's say you want to track down your monthly expenses in Python programming language."
+        },
+        {
+            "id": 5,
+            "lecture_title": "Variables in python ",
+            "start": 19.400000000000002,
+            "end": 26.400000000000002,
+            "text": " What you need to do first to solve this problem is store unusual expenses in some place"
+        },
+        {
+            "id": 6,
+            "lecture_title": "Variables in python ",
+            "start": 26.4,
+            "end": 32.4,
+            "text": " and then use that place to do a sum of all those individual expenses to come up with your total"
+        },
+        {
+            "id": 7,
+            "lecture_title": "Variables in python ",
+            "start": 32.4,
+            "end": 33.4,
+            "text": " expense."
+        },
+        {
+            "id": 8,
+            "lecture_title": "Variables in python ",
+            "start": 33.4,
+            "end": 38.4,
+            "text": " So we'll go ahead and create variable to store all these individual expenses."
+        },
+        {
+            "id": 9,
+            "lecture_title": "Variables in python ",
+            "start": 38.4,
+            "end": 41.7,
+            "text": " So for example, let's on rent, you are spending $1220."
+        },
+        {
+            "id": 10,
+            "lecture_title": "Variables in python ",
+            "start": 41.7,
+            "end": 49.2,
+            "text": " So what we just did here is we created this variable called rent and we placed value 1220 into it."
+        },
+        {
+            "id": 11,
+            "lecture_title": "Variables in python ",
+            "start": 49.2,
+            "end": 53.9,
+            "text": " So using assignment operator, you can put a value inside a variable."
+        },
+        {
+            "id": 12,
+            "lecture_title": "Variables in python ",
+            "start": 53.9,
+            "end": 59.6,
+            "text": " So the left hand side of the assignment operator is a variable name and right hand side is the value."
+        },
+        {
+            "id": 13,
+            "lecture_title": "Variables in python ",
+            "start": 59.6,
+            "end": 63.4,
+            "text": " Similarly, you can create variables for other items."
+        },
+        {
+            "id": 14,
+            "lecture_title": "Variables in python ",
+            "start": 63.4,
+            "end": 71.3,
+            "text": " For example, you are spending $202.5 on gas and you are spending some money on groceries."
+        },
+        {
+            "id": 15,
+            "lecture_title": "Variables in python ",
+            "start": 71.3,
+            "end": 72.8,
+            "text": " So we just created three variables."
+        },
+        {
+            "id": 16,
+            "lecture_title": "Variables in python ",
+            "start": 72.8,
+            "end": 77.9,
+            "text": " Now if you print that value, you can print it like this."
+        },
+        {
+            "id": 17,
+            "lecture_title": "Variables in python ",
+            "start": 77.9,
+            "end": 83.3,
+            "text": " So by using this statement, what you're doing is you are accessing this variable called rent"
+        },
+        {
+            "id": 18,
+            "lecture_title": "Variables in python ",
+            "start": 83.3,
+            "end": 86.2,
+            "text": " and you are printing the value in it."
+        },
+        {
+            "id": 19,
+            "lecture_title": "Variables in python ",
+            "start": 86.2,
+            "end": 96.0,
+            "text": " Okay, now to calculate the total monthly expenses, all you do is just add those three things."
+        },
+        {
+            "id": 20,
+            "lecture_title": "Variables in python ",
+            "start": 96.0,
+            "end": 98.89999999999999,
+            "text": " And this is the syntax on how to do it in Python."
+        },
+        {
+            "id": 21,
+            "lecture_title": "Variables in python ",
+            "start": 98.89999999999999,
+            "end": 105.3,
+            "text": " So you created a fourth variable called total and you added all these three individual values in it."
+        },
+        {
+            "id": 22,
+            "lecture_title": "Variables in python ",
+            "start": 105.3,
+            "end": 110.7,
+            "text": " So if you print total, you will get this."
+        },
+        {
+            "id": 23,
+            "lecture_title": "Variables in python ",
+            "start": 110.7,
+            "end": 116.7,
+            "text": " Okay, now variables are called variables because the value in it can vary."
+        },
+        {
+            "id": 24,
+            "lecture_title": "Variables in python ",
+            "start": 116.7,
+            "end": 122.4,
+            "text": " So for example, now let's say, instead your rent went up and it become $1,400."
+        },
+        {
+            "id": 25,
+            "lecture_title": "Variables in python ",
+            "start": 122.4,
+            "end": 125.9,
+            "text": " So you can use the same variable as an assignment, different value."
+        },
+        {
+            "id": 26,
+            "lecture_title": "Variables in python ",
+            "start": 125.9,
+            "end": 127.7,
+            "text": " So again, the container is same."
+        },
+        {
+            "id": 27,
+            "lecture_title": "Variables in python ",
+            "start": 127.7,
+            "end": 132.9,
+            "text": " It's just that you now remove the previous value and you put the new value in it."
+        },
+        {
+            "id": 28,
+            "lecture_title": "Variables in python ",
+            "start": 132.9,
+            "end": 136.3,
+            "text": " You can also put tax data into it."
+        },
+        {
+            "id": 29,
+            "lecture_title": "Variables in python ",
+            "start": 136.3,
+            "end": 143.0,
+            "text": " So for example, now I want to store the name of those individual expense items."
+        },
+        {
+            "id": 30,
+            "lecture_title": "Variables in python ",
+            "start": 143.0,
+            "end": 149.0,
+            "text": " So you can create a variable called item and put the name item."
+        },
+        {
+            "id": 31,
+            "lecture_title": "Variables in python ",
+            "start": 149.0,
+            "end": 154.5,
+            "text": " My item to was gas and my item three was groceries."
+        },
+        {
+            "id": 32,
+            "lecture_title": "Variables in python ",
+            "start": 154.5,
+            "end": 158.70000000000002,
+            "text": " So this way, now you can just print all those items."
+        },
+        {
+            "id": 33,
+            "lecture_title": "Variables in python ",
+            "start": 158.70000000000002,
+            "end": 162.9,
+            "text": " So you can say my expense items were these."
+        },
+        {
+            "id": 34,
+            "lecture_title": "Variables in python ",
+            "start": 167.0,
+            "end": 173.4,
+            "text": " So you see like when you do this, it is printing the value inside these three variables."
+        },
+        {
+            "id": 35,
+            "lecture_title": "Variables in python ",
+            "start": 173.4,
+            "end": 177.8,
+            "text": " Now there are certain rules on variable naming conventions."
+        },
+        {
+            "id": 36,
+            "lecture_title": "Variables in python ",
+            "start": 177.8,
+            "end": 185.0,
+            "text": " So for example, you cannot use certain Python keywords like the predefined keywords as variable name."
+        },
+        {
+            "id": 37,
+            "lecture_title": "Variables in python ",
+            "start": 185.0,
+            "end": 189.5,
+            "text": " For example, true is a keyword in Python."
+        },
+        {
+            "id": 38,
+            "lecture_title": "Variables in python ",
+            "start": 189.5,
+            "end": 193.3,
+            "text": " What I mean by that is it has a specific meaning in Python."
+        },
+        {
+            "id": 39,
+            "lecture_title": "Variables in python ",
+            "start": 193.3,
+            "end": 196.0,
+            "text": " So you cannot use it as a variable name."
+        },
+        {
+            "id": 40,
+            "lecture_title": "Variables in python ",
+            "start": 196.0,
+            "end": 201.10000000000002,
+            "text": " So if you try to do that, you will get this error to get a completely stuff Python keywords."
+        },
+        {
+            "id": 41,
+            "lecture_title": "Variables in python ",
+            "start": 201.10000000000002,
+            "end": 204.4,
+            "text": " You can just Google it and you'll get a list."
+        },
+        {
+            "id": 42,
+            "lecture_title": "Variables in python ",
+            "start": 204.4,
+            "end": 207.0,
+            "text": " So don't use that list as variable names."
+        },
+        {
+            "id": 43,
+            "lecture_title": "Variables in python ",
+            "start": 207.0,
+            "end": 210.4,
+            "text": " Other than that, you cannot use facial characters in it."
+        },
+        {
+            "id": 44,
+            "lecture_title": "Variables in python ",
+            "start": 210.4,
+            "end": 218.10000000000002,
+            "text": " For example, if I create a variable like this, then also it won't work because I have plus sign here."
+        },
+        {
+            "id": 45,
+            "lecture_title": "Variables in python ",
+            "start": 218.10000000000002,
+            "end": 219.10000000000002,
+            "text": " Okay."
+        },
+        {
+            "id": 46,
+            "lecture_title": "Variables in python ",
+            "start": 219.10000000000002,
+            "end": 221.60000000000002,
+            "text": " So that was all about variable."
+        },
+        {
+            "id": 47,
+            "lecture_title": "Variables in python ",
+            "start": 221.60000000000002,
+            "end": 222.5,
+            "text": " Thanks for watching."
+        }
+    ]
+}
